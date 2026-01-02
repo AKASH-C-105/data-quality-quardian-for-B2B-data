@@ -1,0 +1,67 @@
+{
+  "job_id": "a08ee7ae",
+  "timestamp": "2026-01-02T20:36:25.825381",
+  "data_type": "company",
+  "total_records": 500,
+  "clean_records": 15,
+  "null_records": 0,
+  "duplicate_records": 485,
+  "data_quality_score": 70.9,
+  "null_detection": {
+    "total_records": 500,
+    "clean_records": 500,
+    "null_records": 0,
+    "null_percentage": 0.0,
+    "null_by_field": {
+      "domain": 0
+    },
+    "required_fields_checked": [
+      "domain"
+    ]
+  },
+  "duplicate_detection": {
+    "total_records": 500,
+    "unique_records": 15,
+    "duplicate_records": 485,
+    "duplicate_groups": 15,
+    "duplicate_percentage": 97.0,
+    "exact_matches": 15,
+    "fuzzy_matches": 0,
+    "similarity_threshold": 85
+  },
+  "validation": {
+    "total_records": 15,
+    "records_with_issues": 0,
+    "issues_by_type": {
+      "country_standardized": 6
+    }
+  },
+  "llm_corrections": {
+    "job_mappings": [],
+    "industry_standardizations": [
+      {
+        "original": "Finance",
+        "standardized": "Financial Services",
+        "confidence": 0.9
+      },
+      {
+        "original": "Finance",
+        "standardized": "Financial Services",
+        "confidence": 0.9
+      }
+    ],
+    "company_standardizations": [],
+    "domain_corrections": []
+  },
+  "llm_status": {
+    "gemini_available": true,
+    "is_configured": false,
+    "api_key_set": false,
+    "model": null
+  },
+  "issues_by_type": {
+    "missing_domain": 0,
+    "country_standardized": 6,
+    "duplicates": 485
+  }
+}

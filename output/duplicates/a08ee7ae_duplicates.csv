@@ -1,0 +1,486 @@
+company_id,company_name,domain,industry,country,company_size,revenue,source,_duplicate_of,_match_type,_match_field,_similarity
+C0016,Infosys,infosys.com,Finance,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0031,Infosys,infosys.com,Healthcare,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0046,Infosys,infosys.com,Marketing,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0061,Infosys,infosys.com,Education,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0076,Infosys,infosys.com,E-Commerce,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0091,Infosys,infosys.com,Consulting,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0106,Infosys,infosys.com,Information Technology,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0121,Infosys,infosys.com,Finance,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0136,Infosys,infosys.com,Healthcare,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0151,Infosys,infosys.com,Marketing,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0166,Infosys,infosys.com,Education,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0181,Infosys,infosys.com,E-Commerce,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0196,Infosys,infosys.com,Consulting,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0211,Infosys,infosys.com,Information Technology,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0226,Infosys,infosys.com,Finance,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0241,Infosys,infosys.com,Healthcare,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0256,Infosys,infosys.com,Marketing,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0271,Infosys,infosys.com,Education,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0286,Infosys,infosys.com,E-Commerce,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0301,Infosys,infosys.com,Consulting,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0316,Infosys,infosys.com,Information Technology,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0331,Infosys,infosys.com,Finance,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0346,Infosys,infosys.com,Healthcare,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0361,Infosys,infosys.com,Marketing,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0376,Infosys,infosys.com,Education,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0391,Infosys,infosys.com,E-Commerce,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0406,Infosys,infosys.com,Consulting,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0421,Infosys,infosys.com,Information Technology,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0436,Infosys,infosys.com,Finance,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0451,Infosys,infosys.com,Healthcare,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0466,Infosys,infosys.com,Marketing,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0481,Infosys,infosys.com,Education,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0496,Infosys,infosys.com,E-Commerce,India,51-200,10M,LinkedIn,0,exact,domain,100
+C0017,Tata Consultancy Services,tcs.com,Healthcare,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0032,Tata Consultancy Services,tcs.com,Marketing,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0047,Tata Consultancy Services,tcs.com,Education,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0062,Tata Consultancy Services,tcs.com,E-Commerce,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0077,Tata Consultancy Services,tcs.com,Consulting,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0092,Tata Consultancy Services,tcs.com,Information Technology,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0107,Tata Consultancy Services,tcs.com,Finance,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0122,Tata Consultancy Services,tcs.com,Healthcare,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0137,Tata Consultancy Services,tcs.com,Marketing,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0152,Tata Consultancy Services,tcs.com,Education,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0167,Tata Consultancy Services,tcs.com,E-Commerce,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0182,Tata Consultancy Services,tcs.com,Consulting,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0197,Tata Consultancy Services,tcs.com,Information Technology,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0212,Tata Consultancy Services,tcs.com,Finance,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0227,Tata Consultancy Services,tcs.com,Healthcare,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0242,Tata Consultancy Services,tcs.com,Marketing,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0257,Tata Consultancy Services,tcs.com,Education,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0272,Tata Consultancy Services,tcs.com,E-Commerce,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0287,Tata Consultancy Services,tcs.com,Consulting,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0302,Tata Consultancy Services,tcs.com,Information Technology,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0317,Tata Consultancy Services,tcs.com,Finance,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0332,Tata Consultancy Services,tcs.com,Healthcare,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0347,Tata Consultancy Services,tcs.com,Marketing,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0362,Tata Consultancy Services,tcs.com,Education,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0377,Tata Consultancy Services,tcs.com,E-Commerce,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0392,Tata Consultancy Services,tcs.com,Consulting,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0407,Tata Consultancy Services,tcs.com,Information Technology,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0422,Tata Consultancy Services,tcs.com,Finance,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0437,Tata Consultancy Services,tcs.com,Healthcare,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0452,Tata Consultancy Services,tcs.com,Marketing,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0467,Tata Consultancy Services,tcs.com,Education,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0482,Tata Consultancy Services,tcs.com,E-Commerce,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0497,Tata Consultancy Services,tcs.com,Consulting,USA,201-500,50M,LinkedIn,1,exact,domain,100
+C0018,Accenture,accenture.com,Marketing,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0033,Accenture,accenture.com,Education,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0048,Accenture,accenture.com,E-Commerce,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0063,Accenture,accenture.com,Consulting,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0078,Accenture,accenture.com,Information Technology,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0093,Accenture,accenture.com,Finance,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0108,Accenture,accenture.com,Healthcare,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0123,Accenture,accenture.com,Marketing,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0138,Accenture,accenture.com,Education,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0153,Accenture,accenture.com,E-Commerce,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0168,Accenture,accenture.com,Consulting,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0183,Accenture,accenture.com,Information Technology,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0198,Accenture,accenture.com,Finance,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0213,Accenture,accenture.com,Healthcare,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0228,Accenture,accenture.com,Marketing,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0243,Accenture,accenture.com,Education,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0258,Accenture,accenture.com,E-Commerce,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0273,Accenture,accenture.com,Consulting,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0288,Accenture,accenture.com,Information Technology,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0303,Accenture,accenture.com,Finance,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0318,Accenture,accenture.com,Healthcare,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0333,Accenture,accenture.com,Marketing,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0348,Accenture,accenture.com,Education,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0363,Accenture,accenture.com,E-Commerce,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0378,Accenture,accenture.com,Consulting,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0393,Accenture,accenture.com,Information Technology,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0408,Accenture,accenture.com,Finance,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0423,Accenture,accenture.com,Healthcare,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0438,Accenture,accenture.com,Marketing,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0453,Accenture,accenture.com,Education,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0468,Accenture,accenture.com,E-Commerce,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0483,Accenture,accenture.com,Consulting,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0498,Accenture,accenture.com,Information Technology,UK,501-1000,100M,LinkedIn,2,exact,domain,100
+C0019,Wipro,wipro.com,Education,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0034,Wipro,wipro.com,E-Commerce,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0049,Wipro,wipro.com,Consulting,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0064,Wipro,wipro.com,Information Technology,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0079,Wipro,wipro.com,Finance,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0094,Wipro,wipro.com,Healthcare,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0109,Wipro,wipro.com,Marketing,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0124,Wipro,wipro.com,Education,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0139,Wipro,wipro.com,E-Commerce,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0154,Wipro,wipro.com,Consulting,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0169,Wipro,wipro.com,Information Technology,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0184,Wipro,wipro.com,Finance,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0199,Wipro,wipro.com,Healthcare,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0214,Wipro,wipro.com,Marketing,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0229,Wipro,wipro.com,Education,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0244,Wipro,wipro.com,E-Commerce,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0259,Wipro,wipro.com,Consulting,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0274,Wipro,wipro.com,Information Technology,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0289,Wipro,wipro.com,Finance,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0304,Wipro,wipro.com,Healthcare,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0319,Wipro,wipro.com,Marketing,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0334,Wipro,wipro.com,Education,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0349,Wipro,wipro.com,E-Commerce,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0364,Wipro,wipro.com,Consulting,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0379,Wipro,wipro.com,Information Technology,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0394,Wipro,wipro.com,Finance,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0409,Wipro,wipro.com,Healthcare,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0424,Wipro,wipro.com,Marketing,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0439,Wipro,wipro.com,Education,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0454,Wipro,wipro.com,E-Commerce,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0469,Wipro,wipro.com,Consulting,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0484,Wipro,wipro.com,Information Technology,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0499,Wipro,wipro.com,Finance,Germany,1000-5000,500M,LinkedIn,3,exact,domain,100
+C0020,Zoho,zoho.com,E-Commerce,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0035,Zoho,zoho.com,Consulting,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0050,Zoho,zoho.com,Information Technology,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0065,Zoho,zoho.com,Finance,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0080,Zoho,zoho.com,Healthcare,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0095,Zoho,zoho.com,Marketing,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0110,Zoho,zoho.com,Education,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0125,Zoho,zoho.com,E-Commerce,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0140,Zoho,zoho.com,Consulting,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0155,Zoho,zoho.com,Information Technology,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0170,Zoho,zoho.com,Finance,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0185,Zoho,zoho.com,Healthcare,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0200,Zoho,zoho.com,Marketing,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0215,Zoho,zoho.com,Education,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0230,Zoho,zoho.com,E-Commerce,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0245,Zoho,zoho.com,Consulting,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0260,Zoho,zoho.com,Information Technology,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0275,Zoho,zoho.com,Finance,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0290,Zoho,zoho.com,Healthcare,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0305,Zoho,zoho.com,Marketing,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0320,Zoho,zoho.com,Education,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0335,Zoho,zoho.com,E-Commerce,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0350,Zoho,zoho.com,Consulting,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0365,Zoho,zoho.com,Information Technology,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0380,Zoho,zoho.com,Finance,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0395,Zoho,zoho.com,Healthcare,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0410,Zoho,zoho.com,Marketing,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0425,Zoho,zoho.com,Education,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0440,Zoho,zoho.com,E-Commerce,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0455,Zoho,zoho.com,Consulting,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0470,Zoho,zoho.com,Information Technology,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0485,Zoho,zoho.com,Finance,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0500,Zoho,zoho.com,Healthcare,Canada,5000+,1B,LinkedIn,4,exact,domain,100
+C0021,Google,google.com,Consulting,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0036,Google,google.com,Information Technology,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0051,Google,google.com,Finance,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0066,Google,google.com,Healthcare,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0081,Google,google.com,Marketing,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0096,Google,google.com,Education,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0111,Google,google.com,E-Commerce,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0126,Google,google.com,Consulting,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0141,Google,google.com,Information Technology,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0156,Google,google.com,Finance,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0171,Google,google.com,Healthcare,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0186,Google,google.com,Marketing,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0201,Google,google.com,Education,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0216,Google,google.com,E-Commerce,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0231,Google,google.com,Consulting,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0246,Google,google.com,Information Technology,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0261,Google,google.com,Finance,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0276,Google,google.com,Healthcare,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0291,Google,google.com,Marketing,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0306,Google,google.com,Education,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0321,Google,google.com,E-Commerce,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0336,Google,google.com,Consulting,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0351,Google,google.com,Information Technology,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0366,Google,google.com,Finance,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0381,Google,google.com,Healthcare,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0396,Google,google.com,Marketing,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0411,Google,google.com,Education,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0426,Google,google.com,E-Commerce,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0441,Google,google.com,Consulting,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0456,Google,google.com,Information Technology,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0471,Google,google.com,Finance,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0486,Google,google.com,Healthcare,India,51-200,10M,LinkedIn,5,exact,domain,100
+C0022,Microsoft,microsoft.com,Information Technology,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0037,Microsoft,microsoft.com,Finance,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0052,Microsoft,microsoft.com,Healthcare,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0067,Microsoft,microsoft.com,Marketing,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0082,Microsoft,microsoft.com,Education,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0097,Microsoft,microsoft.com,E-Commerce,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0112,Microsoft,microsoft.com,Consulting,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0127,Microsoft,microsoft.com,Information Technology,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0142,Microsoft,microsoft.com,Finance,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0157,Microsoft,microsoft.com,Healthcare,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0172,Microsoft,microsoft.com,Marketing,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0187,Microsoft,microsoft.com,Education,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0202,Microsoft,microsoft.com,E-Commerce,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0217,Microsoft,microsoft.com,Consulting,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0232,Microsoft,microsoft.com,Information Technology,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0247,Microsoft,microsoft.com,Finance,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0262,Microsoft,microsoft.com,Healthcare,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0277,Microsoft,microsoft.com,Marketing,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0292,Microsoft,microsoft.com,Education,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0307,Microsoft,microsoft.com,E-Commerce,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0322,Microsoft,microsoft.com,Consulting,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0337,Microsoft,microsoft.com,Information Technology,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0352,Microsoft,microsoft.com,Finance,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0367,Microsoft,microsoft.com,Healthcare,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0382,Microsoft,microsoft.com,Marketing,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0397,Microsoft,microsoft.com,Education,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0412,Microsoft,microsoft.com,E-Commerce,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0427,Microsoft,microsoft.com,Consulting,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0442,Microsoft,microsoft.com,Information Technology,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0457,Microsoft,microsoft.com,Finance,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0472,Microsoft,microsoft.com,Healthcare,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0487,Microsoft,microsoft.com,Marketing,USA,201-500,50M,LinkedIn,6,exact,domain,100
+C0023,Amazon,amazon.com,Finance,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0038,Amazon,amazon.com,Healthcare,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0053,Amazon,amazon.com,Marketing,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0068,Amazon,amazon.com,Education,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0083,Amazon,amazon.com,E-Commerce,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0098,Amazon,amazon.com,Consulting,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0113,Amazon,amazon.com,Information Technology,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0128,Amazon,amazon.com,Finance,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0143,Amazon,amazon.com,Healthcare,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0158,Amazon,amazon.com,Marketing,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0173,Amazon,amazon.com,Education,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0188,Amazon,amazon.com,E-Commerce,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0203,Amazon,amazon.com,Consulting,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0218,Amazon,amazon.com,Information Technology,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0233,Amazon,amazon.com,Finance,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0248,Amazon,amazon.com,Healthcare,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0263,Amazon,amazon.com,Marketing,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0278,Amazon,amazon.com,Education,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0293,Amazon,amazon.com,E-Commerce,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0308,Amazon,amazon.com,Consulting,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0323,Amazon,amazon.com,Information Technology,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0338,Amazon,amazon.com,Finance,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0353,Amazon,amazon.com,Healthcare,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0368,Amazon,amazon.com,Marketing,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0383,Amazon,amazon.com,Education,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0398,Amazon,amazon.com,E-Commerce,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0413,Amazon,amazon.com,Consulting,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0428,Amazon,amazon.com,Information Technology,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0443,Amazon,amazon.com,Finance,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0458,Amazon,amazon.com,Healthcare,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0473,Amazon,amazon.com,Marketing,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0488,Amazon,amazon.com,Education,UK,501-1000,100M,LinkedIn,7,exact,domain,100
+C0024,Adobe,adobe.com,Healthcare,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0039,Adobe,adobe.com,Marketing,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0054,Adobe,adobe.com,Education,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0069,Adobe,adobe.com,E-Commerce,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0084,Adobe,adobe.com,Consulting,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0099,Adobe,adobe.com,Information Technology,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0114,Adobe,adobe.com,Finance,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0129,Adobe,adobe.com,Healthcare,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0144,Adobe,adobe.com,Marketing,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0159,Adobe,adobe.com,Education,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0174,Adobe,adobe.com,E-Commerce,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0189,Adobe,adobe.com,Consulting,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0204,Adobe,adobe.com,Information Technology,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0219,Adobe,adobe.com,Finance,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0234,Adobe,adobe.com,Healthcare,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0249,Adobe,adobe.com,Marketing,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0264,Adobe,adobe.com,Education,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0279,Adobe,adobe.com,E-Commerce,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0294,Adobe,adobe.com,Consulting,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0309,Adobe,adobe.com,Information Technology,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0324,Adobe,adobe.com,Finance,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0339,Adobe,adobe.com,Healthcare,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0354,Adobe,adobe.com,Marketing,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0369,Adobe,adobe.com,Education,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0384,Adobe,adobe.com,E-Commerce,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0399,Adobe,adobe.com,Consulting,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0414,Adobe,adobe.com,Information Technology,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0429,Adobe,adobe.com,Finance,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0444,Adobe,adobe.com,Healthcare,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0459,Adobe,adobe.com,Marketing,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0474,Adobe,adobe.com,Education,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0489,Adobe,adobe.com,E-Commerce,Germany,1000-5000,500M,LinkedIn,8,exact,domain,100
+C0025,Oracle,oracle.com,Marketing,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0040,Oracle,oracle.com,Education,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0055,Oracle,oracle.com,E-Commerce,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0070,Oracle,oracle.com,Consulting,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0085,Oracle,oracle.com,Information Technology,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0100,Oracle,oracle.com,Finance,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0115,Oracle,oracle.com,Healthcare,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0130,Oracle,oracle.com,Marketing,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0145,Oracle,oracle.com,Education,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0160,Oracle,oracle.com,E-Commerce,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0175,Oracle,oracle.com,Consulting,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0190,Oracle,oracle.com,Information Technology,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0205,Oracle,oracle.com,Finance,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0220,Oracle,oracle.com,Healthcare,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0235,Oracle,oracle.com,Marketing,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0250,Oracle,oracle.com,Education,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0265,Oracle,oracle.com,E-Commerce,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0280,Oracle,oracle.com,Consulting,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0295,Oracle,oracle.com,Information Technology,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0310,Oracle,oracle.com,Finance,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0325,Oracle,oracle.com,Healthcare,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0340,Oracle,oracle.com,Marketing,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0355,Oracle,oracle.com,Education,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0370,Oracle,oracle.com,E-Commerce,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0385,Oracle,oracle.com,Consulting,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0400,Oracle,oracle.com,Information Technology,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0415,Oracle,oracle.com,Finance,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0430,Oracle,oracle.com,Healthcare,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0445,Oracle,oracle.com,Marketing,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0460,Oracle,oracle.com,Education,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0475,Oracle,oracle.com,E-Commerce,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0490,Oracle,oracle.com,Consulting,Canada,5000+,1B,LinkedIn,9,exact,domain,100
+C0026,IBM,ibm.com,Education,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0041,IBM,ibm.com,E-Commerce,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0056,IBM,ibm.com,Consulting,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0071,IBM,ibm.com,Information Technology,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0086,IBM,ibm.com,Finance,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0101,IBM,ibm.com,Healthcare,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0116,IBM,ibm.com,Marketing,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0131,IBM,ibm.com,Education,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0146,IBM,ibm.com,E-Commerce,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0161,IBM,ibm.com,Consulting,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0176,IBM,ibm.com,Information Technology,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0191,IBM,ibm.com,Finance,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0206,IBM,ibm.com,Healthcare,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0221,IBM,ibm.com,Marketing,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0236,IBM,ibm.com,Education,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0251,IBM,ibm.com,E-Commerce,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0266,IBM,ibm.com,Consulting,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0281,IBM,ibm.com,Information Technology,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0296,IBM,ibm.com,Finance,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0311,IBM,ibm.com,Healthcare,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0326,IBM,ibm.com,Marketing,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0341,IBM,ibm.com,Education,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0356,IBM,ibm.com,E-Commerce,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0371,IBM,ibm.com,Consulting,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0386,IBM,ibm.com,Information Technology,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0401,IBM,ibm.com,Finance,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0416,IBM,ibm.com,Healthcare,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0431,IBM,ibm.com,Marketing,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0446,IBM,ibm.com,Education,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0461,IBM,ibm.com,E-Commerce,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0476,IBM,ibm.com,Consulting,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0491,IBM,ibm.com,Information Technology,India,51-200,10M,LinkedIn,10,exact,domain,100
+C0027,Deloitte,deloitte.com,E-Commerce,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0042,Deloitte,deloitte.com,Consulting,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0057,Deloitte,deloitte.com,Information Technology,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0072,Deloitte,deloitte.com,Finance,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0087,Deloitte,deloitte.com,Healthcare,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0102,Deloitte,deloitte.com,Marketing,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0117,Deloitte,deloitte.com,Education,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0132,Deloitte,deloitte.com,E-Commerce,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0147,Deloitte,deloitte.com,Consulting,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0162,Deloitte,deloitte.com,Information Technology,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0177,Deloitte,deloitte.com,Finance,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0192,Deloitte,deloitte.com,Healthcare,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0207,Deloitte,deloitte.com,Marketing,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0222,Deloitte,deloitte.com,Education,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0237,Deloitte,deloitte.com,E-Commerce,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0252,Deloitte,deloitte.com,Consulting,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0267,Deloitte,deloitte.com,Information Technology,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0282,Deloitte,deloitte.com,Finance,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0297,Deloitte,deloitte.com,Healthcare,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0312,Deloitte,deloitte.com,Marketing,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0327,Deloitte,deloitte.com,Education,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0342,Deloitte,deloitte.com,E-Commerce,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0357,Deloitte,deloitte.com,Consulting,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0372,Deloitte,deloitte.com,Information Technology,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0387,Deloitte,deloitte.com,Finance,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0402,Deloitte,deloitte.com,Healthcare,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0417,Deloitte,deloitte.com,Marketing,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0432,Deloitte,deloitte.com,Education,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0447,Deloitte,deloitte.com,E-Commerce,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0462,Deloitte,deloitte.com,Consulting,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0477,Deloitte,deloitte.com,Information Technology,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0492,Deloitte,deloitte.com,Finance,USA,201-500,50M,LinkedIn,11,exact,domain,100
+C0028,EY,ey.com,Consulting,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0043,EY,ey.com,Information Technology,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0058,EY,ey.com,Finance,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0073,EY,ey.com,Healthcare,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0088,EY,ey.com,Marketing,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0103,EY,ey.com,Education,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0118,EY,ey.com,E-Commerce,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0133,EY,ey.com,Consulting,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0148,EY,ey.com,Information Technology,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0163,EY,ey.com,Finance,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0178,EY,ey.com,Healthcare,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0193,EY,ey.com,Marketing,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0208,EY,ey.com,Education,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0223,EY,ey.com,E-Commerce,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0238,EY,ey.com,Consulting,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0253,EY,ey.com,Information Technology,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0268,EY,ey.com,Finance,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0283,EY,ey.com,Healthcare,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0298,EY,ey.com,Marketing,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0313,EY,ey.com,Education,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0328,EY,ey.com,E-Commerce,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0343,EY,ey.com,Consulting,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0358,EY,ey.com,Information Technology,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0373,EY,ey.com,Finance,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0388,EY,ey.com,Healthcare,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0403,EY,ey.com,Marketing,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0418,EY,ey.com,Education,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0433,EY,ey.com,E-Commerce,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0448,EY,ey.com,Consulting,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0463,EY,ey.com,Information Technology,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0478,EY,ey.com,Finance,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0493,EY,ey.com,Healthcare,UK,501-1000,100M,LinkedIn,12,exact,domain,100
+C0029,PwC,pwc.com,Information Technology,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0044,PwC,pwc.com,Finance,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0059,PwC,pwc.com,Healthcare,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0074,PwC,pwc.com,Marketing,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0089,PwC,pwc.com,Education,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0104,PwC,pwc.com,E-Commerce,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0119,PwC,pwc.com,Consulting,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0134,PwC,pwc.com,Information Technology,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0149,PwC,pwc.com,Finance,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0164,PwC,pwc.com,Healthcare,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0179,PwC,pwc.com,Marketing,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0194,PwC,pwc.com,Education,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0209,PwC,pwc.com,E-Commerce,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0224,PwC,pwc.com,Consulting,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0239,PwC,pwc.com,Information Technology,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0254,PwC,pwc.com,Finance,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0269,PwC,pwc.com,Healthcare,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0284,PwC,pwc.com,Marketing,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0299,PwC,pwc.com,Education,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0314,PwC,pwc.com,E-Commerce,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0329,PwC,pwc.com,Consulting,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0344,PwC,pwc.com,Information Technology,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0359,PwC,pwc.com,Finance,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0374,PwC,pwc.com,Healthcare,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0389,PwC,pwc.com,Marketing,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0404,PwC,pwc.com,Education,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0419,PwC,pwc.com,E-Commerce,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0434,PwC,pwc.com,Consulting,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0449,PwC,pwc.com,Information Technology,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0464,PwC,pwc.com,Finance,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0479,PwC,pwc.com,Healthcare,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0494,PwC,pwc.com,Marketing,Germany,1000-5000,500M,LinkedIn,13,exact,domain,100
+C0030,KPMG,kpmg.com,Finance,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0045,KPMG,kpmg.com,Healthcare,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0060,KPMG,kpmg.com,Marketing,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0075,KPMG,kpmg.com,Education,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0090,KPMG,kpmg.com,E-Commerce,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0105,KPMG,kpmg.com,Consulting,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0120,KPMG,kpmg.com,Information Technology,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0135,KPMG,kpmg.com,Finance,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0150,KPMG,kpmg.com,Healthcare,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0165,KPMG,kpmg.com,Marketing,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0180,KPMG,kpmg.com,Education,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0195,KPMG,kpmg.com,E-Commerce,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0210,KPMG,kpmg.com,Consulting,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0225,KPMG,kpmg.com,Information Technology,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0240,KPMG,kpmg.com,Finance,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0255,KPMG,kpmg.com,Healthcare,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0270,KPMG,kpmg.com,Marketing,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0285,KPMG,kpmg.com,Education,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0300,KPMG,kpmg.com,E-Commerce,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0315,KPMG,kpmg.com,Consulting,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0330,KPMG,kpmg.com,Information Technology,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0345,KPMG,kpmg.com,Finance,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0360,KPMG,kpmg.com,Healthcare,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0375,KPMG,kpmg.com,Marketing,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0390,KPMG,kpmg.com,Education,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0405,KPMG,kpmg.com,E-Commerce,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0420,KPMG,kpmg.com,Consulting,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0435,KPMG,kpmg.com,Information Technology,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0450,KPMG,kpmg.com,Finance,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0465,KPMG,kpmg.com,Healthcare,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0480,KPMG,kpmg.com,Marketing,Canada,5000+,1B,LinkedIn,14,exact,domain,100
+C0495,KPMG,kpmg.com,Education,Canada,5000+,1B,LinkedIn,14,exact,domain,100

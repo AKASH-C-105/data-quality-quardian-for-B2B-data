@@ -1,0 +1,16 @@
+company_id,company_name,domain,industry,country,company_size,revenue,source,_domain_valid,_domain_error,_country_standardized,_industry_standardized,_industry_confidence
+C0001,Infosys,infosys.com,Information Technology,India,51-200,10M,LinkedIn,True,,India,Information Technology,0.9
+C0002,Tata Consultancy Services,tcs.com,Finance,USA,201-500,50M,LinkedIn,True,,United States,Financial Services,0.9
+C0003,Accenture,accenture.com,Healthcare,UK,501-1000,100M,LinkedIn,True,,United Kingdom,Healthcare,0.9
+C0004,Wipro,wipro.com,Marketing,Germany,1000-5000,500M,LinkedIn,True,,Germany,Marketing,0.5
+C0005,Zoho,zoho.com,Education,Canada,5000+,1B,LinkedIn,True,,Canada,Education,0.9
+C0006,Google,google.com,E-Commerce,India,51-200,10M,LinkedIn,True,,India,E-Commerce,0.9
+C0007,Microsoft,microsoft.com,Consulting,USA,201-500,50M,LinkedIn,True,,United States,Consulting,0.9
+C0008,Amazon,amazon.com,Information Technology,UK,501-1000,100M,LinkedIn,True,,United Kingdom,Information Technology,0.9
+C0009,Adobe,adobe.com,Finance,Germany,1000-5000,500M,LinkedIn,True,,Germany,Financial Services,0.9
+C0010,Oracle,oracle.com,Healthcare,Canada,5000+,1B,LinkedIn,True,,Canada,Healthcare,0.9
+C0011,IBM,ibm.com,Marketing,India,51-200,10M,LinkedIn,True,,India,Marketing,0.5
+C0012,Deloitte,deloitte.com,Education,USA,201-500,50M,LinkedIn,True,,United States,Education,0.9
+C0013,EY,ey.com,E-Commerce,UK,501-1000,100M,LinkedIn,True,,United Kingdom,E-Commerce,0.9
+C0014,PwC,pwc.com,Consulting,Germany,1000-5000,500M,LinkedIn,True,,Germany,Consulting,0.9
+C0015,KPMG,kpmg.com,Information Technology,Canada,5000+,1B,LinkedIn,True,,Canada,Information Technology,0.9

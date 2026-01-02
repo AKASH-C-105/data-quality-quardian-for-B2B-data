@@ -1,0 +1,501 @@
+company_id,company_name,domain,industry,country,company_size,revenue,source
+C0001,Infosys,infosys.com,Information Technology,India,51-200,10M,LinkedIn
+C0002,Tata Consultancy Services,tcs.com,Finance,USA,201-500,50M,LinkedIn
+C0003,Accenture,accenture.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0004,Wipro,wipro.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0005,Zoho,zoho.com,Education,Canada,5000+,1B,LinkedIn
+C0006,Google,google.com,E-Commerce,India,51-200,10M,LinkedIn
+C0007,Microsoft,microsoft.com,Consulting,USA,201-500,50M,LinkedIn
+C0008,Amazon,amazon.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0009,Adobe,adobe.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0010,Oracle,oracle.com,Healthcare,Canada,5000+,1B,LinkedIn
+C0011,IBM,ibm.com,Marketing,India,51-200,10M,LinkedIn
+C0012,Deloitte,deloitte.com,Education,USA,201-500,50M,LinkedIn
+C0013,EY,ey.com,E-Commerce,UK,501-1000,100M,LinkedIn
+C0014,PwC,pwc.com,Consulting,Germany,1000-5000,500M,LinkedIn
+C0015,KPMG,kpmg.com,Information Technology,Canada,5000+,1B,LinkedIn
+C0016,Infosys,infosys.com,Finance,India,51-200,10M,LinkedIn
+C0017,Tata Consultancy Services,tcs.com,Healthcare,USA,201-500,50M,LinkedIn
+C0018,Accenture,accenture.com,Marketing,UK,501-1000,100M,LinkedIn
+C0019,Wipro,wipro.com,Education,Germany,1000-5000,500M,LinkedIn
+C0020,Zoho,zoho.com,E-Commerce,Canada,5000+,1B,LinkedIn
+C0021,Google,google.com,Consulting,India,51-200,10M,LinkedIn
+C0022,Microsoft,microsoft.com,Information Technology,USA,201-500,50M,LinkedIn
+C0023,Amazon,amazon.com,Finance,UK,501-1000,100M,LinkedIn
+C0024,Adobe,adobe.com,Healthcare,Germany,1000-5000,500M,LinkedIn
+C0025,Oracle,oracle.com,Marketing,Canada,5000+,1B,LinkedIn
+C0026,IBM,ibm.com,Education,India,51-200,10M,LinkedIn
+C0027,Deloitte,deloitte.com,E-Commerce,USA,201-500,50M,LinkedIn
+C0028,EY,ey.com,Consulting,UK,501-1000,100M,LinkedIn
+C0029,PwC,pwc.com,Information Technology,Germany,1000-5000,500M,LinkedIn
+C0030,KPMG,kpmg.com,Finance,Canada,5000+,1B,LinkedIn
+C0031,Infosys,infosys.com,Healthcare,India,51-200,10M,LinkedIn
+C0032,Tata Consultancy Services,tcs.com,Marketing,USA,201-500,50M,LinkedIn
+C0033,Accenture,accenture.com,Education,UK,501-1000,100M,LinkedIn
+C0034,Wipro,wipro.com,E-Commerce,Germany,1000-5000,500M,LinkedIn
+C0035,Zoho,zoho.com,Consulting,Canada,5000+,1B,LinkedIn
+C0036,Google,google.com,Information Technology,India,51-200,10M,LinkedIn
+C0037,Microsoft,microsoft.com,Finance,USA,201-500,50M,LinkedIn
+C0038,Amazon,amazon.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0039,Adobe,adobe.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0040,Oracle,oracle.com,Education,Canada,5000+,1B,LinkedIn
+C0041,IBM,ibm.com,E-Commerce,India,51-200,10M,LinkedIn
+C0042,Deloitte,deloitte.com,Consulting,USA,201-500,50M,LinkedIn
+C0043,EY,ey.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0044,PwC,pwc.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0045,KPMG,kpmg.com,Healthcare,Canada,5000+,1B,LinkedIn
+C0046,Infosys,infosys.com,Marketing,India,51-200,10M,LinkedIn
+C0047,Tata Consultancy Services,tcs.com,Education,USA,201-500,50M,LinkedIn
+C0048,Accenture,accenture.com,E-Commerce,UK,501-1000,100M,LinkedIn
+C0049,Wipro,wipro.com,Consulting,Germany,1000-5000,500M,LinkedIn
+C0050,Zoho,zoho.com,Information Technology,Canada,5000+,1B,LinkedIn
+C0051,Google,google.com,Finance,India,51-200,10M,LinkedIn
+C0052,Microsoft,microsoft.com,Healthcare,USA,201-500,50M,LinkedIn
+C0053,Amazon,amazon.com,Marketing,UK,501-1000,100M,LinkedIn
+C0054,Adobe,adobe.com,Education,Germany,1000-5000,500M,LinkedIn
+C0055,Oracle,oracle.com,E-Commerce,Canada,5000+,1B,LinkedIn
+C0056,IBM,ibm.com,Consulting,India,51-200,10M,LinkedIn
+C0057,Deloitte,deloitte.com,Information Technology,USA,201-500,50M,LinkedIn
+C0058,EY,ey.com,Finance,UK,501-1000,100M,LinkedIn
+C0059,PwC,pwc.com,Healthcare,Germany,1000-5000,500M,LinkedIn
+C0060,KPMG,kpmg.com,Marketing,Canada,5000+,1B,LinkedIn
+C0061,Infosys,infosys.com,Education,India,51-200,10M,LinkedIn
+C0062,Tata Consultancy Services,tcs.com,E-Commerce,USA,201-500,50M,LinkedIn
+C0063,Accenture,accenture.com,Consulting,UK,501-1000,100M,LinkedIn
+C0064,Wipro,wipro.com,Information Technology,Germany,1000-5000,500M,LinkedIn
+C0065,Zoho,zoho.com,Finance,Canada,5000+,1B,LinkedIn
+C0066,Google,google.com,Healthcare,India,51-200,10M,LinkedIn
+C0067,Microsoft,microsoft.com,Marketing,USA,201-500,50M,LinkedIn
+C0068,Amazon,amazon.com,Education,UK,501-1000,100M,LinkedIn
+C0069,Adobe,adobe.com,E-Commerce,Germany,1000-5000,500M,LinkedIn
+C0070,Oracle,oracle.com,Consulting,Canada,5000+,1B,LinkedIn
+C0071,IBM,ibm.com,Information Technology,India,51-200,10M,LinkedIn
+C0072,Deloitte,deloitte.com,Finance,USA,201-500,50M,LinkedIn
+C0073,EY,ey.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0074,PwC,pwc.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0075,KPMG,kpmg.com,Education,Canada,5000+,1B,LinkedIn
+C0076,Infosys,infosys.com,E-Commerce,India,51-200,10M,LinkedIn
+C0077,Tata Consultancy Services,tcs.com,Consulting,USA,201-500,50M,LinkedIn
+C0078,Accenture,accenture.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0079,Wipro,wipro.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0080,Zoho,zoho.com,Healthcare,Canada,5000+,1B,LinkedIn
+C0081,Google,google.com,Marketing,India,51-200,10M,LinkedIn
+C0082,Microsoft,microsoft.com,Education,USA,201-500,50M,LinkedIn
+C0083,Amazon,amazon.com,E-Commerce,UK,501-1000,100M,LinkedIn
+C0084,Adobe,adobe.com,Consulting,Germany,1000-5000,500M,LinkedIn
+C0085,Oracle,oracle.com,Information Technology,Canada,5000+,1B,LinkedIn
+C0086,IBM,ibm.com,Finance,India,51-200,10M,LinkedIn
+C0087,Deloitte,deloitte.com,Healthcare,USA,201-500,50M,LinkedIn
+C0088,EY,ey.com,Marketing,UK,501-1000,100M,LinkedIn
+C0089,PwC,pwc.com,Education,Germany,1000-5000,500M,LinkedIn
+C0090,KPMG,kpmg.com,E-Commerce,Canada,5000+,1B,LinkedIn
+C0091,Infosys,infosys.com,Consulting,India,51-200,10M,LinkedIn
+C0092,Tata Consultancy Services,tcs.com,Information Technology,USA,201-500,50M,LinkedIn
+C0093,Accenture,accenture.com,Finance,UK,501-1000,100M,LinkedIn
+C0094,Wipro,wipro.com,Healthcare,Germany,1000-5000,500M,LinkedIn
+C0095,Zoho,zoho.com,Marketing,Canada,5000+,1B,LinkedIn
+C0096,Google,google.com,Education,India,51-200,10M,LinkedIn
+C0097,Microsoft,microsoft.com,E-Commerce,USA,201-500,50M,LinkedIn
+C0098,Amazon,amazon.com,Consulting,UK,501-1000,100M,LinkedIn
+C0099,Adobe,adobe.com,Information Technology,Germany,1000-5000,500M,LinkedIn
+C0100,Oracle,oracle.com,Finance,Canada,5000+,1B,LinkedIn
+C0101,IBM,ibm.com,Healthcare,India,51-200,10M,LinkedIn
+C0102,Deloitte,deloitte.com,Marketing,USA,201-500,50M,LinkedIn
+C0103,EY,ey.com,Education,UK,501-1000,100M,LinkedIn
+C0104,PwC,pwc.com,E-Commerce,Germany,1000-5000,500M,LinkedIn
+C0105,KPMG,kpmg.com,Consulting,Canada,5000+,1B,LinkedIn
+C0106,Infosys,infosys.com,Information Technology,India,51-200,10M,LinkedIn
+C0107,Tata Consultancy Services,tcs.com,Finance,USA,201-500,50M,LinkedIn
+C0108,Accenture,accenture.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0109,Wipro,wipro.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0110,Zoho,zoho.com,Education,Canada,5000+,1B,LinkedIn
+C0111,Google,google.com,E-Commerce,India,51-200,10M,LinkedIn
+C0112,Microsoft,microsoft.com,Consulting,USA,201-500,50M,LinkedIn
+C0113,Amazon,amazon.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0114,Adobe,adobe.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0115,Oracle,oracle.com,Healthcare,Canada,5000+,1B,LinkedIn
+C0116,IBM,ibm.com,Marketing,India,51-200,10M,LinkedIn
+C0117,Deloitte,deloitte.com,Education,USA,201-500,50M,LinkedIn
+C0118,EY,ey.com,E-Commerce,UK,501-1000,100M,LinkedIn
+C0119,PwC,pwc.com,Consulting,Germany,1000-5000,500M,LinkedIn
+C0120,KPMG,kpmg.com,Information Technology,Canada,5000+,1B,LinkedIn
+C0121,Infosys,infosys.com,Finance,India,51-200,10M,LinkedIn
+C0122,Tata Consultancy Services,tcs.com,Healthcare,USA,201-500,50M,LinkedIn
+C0123,Accenture,accenture.com,Marketing,UK,501-1000,100M,LinkedIn
+C0124,Wipro,wipro.com,Education,Germany,1000-5000,500M,LinkedIn
+C0125,Zoho,zoho.com,E-Commerce,Canada,5000+,1B,LinkedIn
+C0126,Google,google.com,Consulting,India,51-200,10M,LinkedIn
+C0127,Microsoft,microsoft.com,Information Technology,USA,201-500,50M,LinkedIn
+C0128,Amazon,amazon.com,Finance,UK,501-1000,100M,LinkedIn
+C0129,Adobe,adobe.com,Healthcare,Germany,1000-5000,500M,LinkedIn
+C0130,Oracle,oracle.com,Marketing,Canada,5000+,1B,LinkedIn
+C0131,IBM,ibm.com,Education,India,51-200,10M,LinkedIn
+C0132,Deloitte,deloitte.com,E-Commerce,USA,201-500,50M,LinkedIn
+C0133,EY,ey.com,Consulting,UK,501-1000,100M,LinkedIn
+C0134,PwC,pwc.com,Information Technology,Germany,1000-5000,500M,LinkedIn
+C0135,KPMG,kpmg.com,Finance,Canada,5000+,1B,LinkedIn
+C0136,Infosys,infosys.com,Healthcare,India,51-200,10M,LinkedIn
+C0137,Tata Consultancy Services,tcs.com,Marketing,USA,201-500,50M,LinkedIn
+C0138,Accenture,accenture.com,Education,UK,501-1000,100M,LinkedIn
+C0139,Wipro,wipro.com,E-Commerce,Germany,1000-5000,500M,LinkedIn
+C0140,Zoho,zoho.com,Consulting,Canada,5000+,1B,LinkedIn
+C0141,Google,google.com,Information Technology,India,51-200,10M,LinkedIn
+C0142,Microsoft,microsoft.com,Finance,USA,201-500,50M,LinkedIn
+C0143,Amazon,amazon.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0144,Adobe,adobe.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0145,Oracle,oracle.com,Education,Canada,5000+,1B,LinkedIn
+C0146,IBM,ibm.com,E-Commerce,India,51-200,10M,LinkedIn
+C0147,Deloitte,deloitte.com,Consulting,USA,201-500,50M,LinkedIn
+C0148,EY,ey.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0149,PwC,pwc.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0150,KPMG,kpmg.com,Healthcare,Canada,5000+,1B,LinkedIn
+C0151,Infosys,infosys.com,Marketing,India,51-200,10M,LinkedIn
+C0152,Tata Consultancy Services,tcs.com,Education,USA,201-500,50M,LinkedIn
+C0153,Accenture,accenture.com,E-Commerce,UK,501-1000,100M,LinkedIn
+C0154,Wipro,wipro.com,Consulting,Germany,1000-5000,500M,LinkedIn
+C0155,Zoho,zoho.com,Information Technology,Canada,5000+,1B,LinkedIn
+C0156,Google,google.com,Finance,India,51-200,10M,LinkedIn
+C0157,Microsoft,microsoft.com,Healthcare,USA,201-500,50M,LinkedIn
+C0158,Amazon,amazon.com,Marketing,UK,501-1000,100M,LinkedIn
+C0159,Adobe,adobe.com,Education,Germany,1000-5000,500M,LinkedIn
+C0160,Oracle,oracle.com,E-Commerce,Canada,5000+,1B,LinkedIn
+C0161,IBM,ibm.com,Consulting,India,51-200,10M,LinkedIn
+C0162,Deloitte,deloitte.com,Information Technology,USA,201-500,50M,LinkedIn
+C0163,EY,ey.com,Finance,UK,501-1000,100M,LinkedIn
+C0164,PwC,pwc.com,Healthcare,Germany,1000-5000,500M,LinkedIn
+C0165,KPMG,kpmg.com,Marketing,Canada,5000+,1B,LinkedIn
+C0166,Infosys,infosys.com,Education,India,51-200,10M,LinkedIn
+C0167,Tata Consultancy Services,tcs.com,E-Commerce,USA,201-500,50M,LinkedIn
+C0168,Accenture,accenture.com,Consulting,UK,501-1000,100M,LinkedIn
+C0169,Wipro,wipro.com,Information Technology,Germany,1000-5000,500M,LinkedIn
+C0170,Zoho,zoho.com,Finance,Canada,5000+,1B,LinkedIn
+C0171,Google,google.com,Healthcare,India,51-200,10M,LinkedIn
+C0172,Microsoft,microsoft.com,Marketing,USA,201-500,50M,LinkedIn
+C0173,Amazon,amazon.com,Education,UK,501-1000,100M,LinkedIn
+C0174,Adobe,adobe.com,E-Commerce,Germany,1000-5000,500M,LinkedIn
+C0175,Oracle,oracle.com,Consulting,Canada,5000+,1B,LinkedIn
+C0176,IBM,ibm.com,Information Technology,India,51-200,10M,LinkedIn
+C0177,Deloitte,deloitte.com,Finance,USA,201-500,50M,LinkedIn
+C0178,EY,ey.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0179,PwC,pwc.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0180,KPMG,kpmg.com,Education,Canada,5000+,1B,LinkedIn
+C0181,Infosys,infosys.com,E-Commerce,India,51-200,10M,LinkedIn
+C0182,Tata Consultancy Services,tcs.com,Consulting,USA,201-500,50M,LinkedIn
+C0183,Accenture,accenture.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0184,Wipro,wipro.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0185,Zoho,zoho.com,Healthcare,Canada,5000+,1B,LinkedIn
+C0186,Google,google.com,Marketing,India,51-200,10M,LinkedIn
+C0187,Microsoft,microsoft.com,Education,USA,201-500,50M,LinkedIn
+C0188,Amazon,amazon.com,E-Commerce,UK,501-1000,100M,LinkedIn
+C0189,Adobe,adobe.com,Consulting,Germany,1000-5000,500M,LinkedIn
+C0190,Oracle,oracle.com,Information Technology,Canada,5000+,1B,LinkedIn
+C0191,IBM,ibm.com,Finance,India,51-200,10M,LinkedIn
+C0192,Deloitte,deloitte.com,Healthcare,USA,201-500,50M,LinkedIn
+C0193,EY,ey.com,Marketing,UK,501-1000,100M,LinkedIn
+C0194,PwC,pwc.com,Education,Germany,1000-5000,500M,LinkedIn
+C0195,KPMG,kpmg.com,E-Commerce,Canada,5000+,1B,LinkedIn
+C0196,Infosys,infosys.com,Consulting,India,51-200,10M,LinkedIn
+C0197,Tata Consultancy Services,tcs.com,Information Technology,USA,201-500,50M,LinkedIn
+C0198,Accenture,accenture.com,Finance,UK,501-1000,100M,LinkedIn
+C0199,Wipro,wipro.com,Healthcare,Germany,1000-5000,500M,LinkedIn
+C0200,Zoho,zoho.com,Marketing,Canada,5000+,1B,LinkedIn
+C0201,Google,google.com,Education,India,51-200,10M,LinkedIn
+C0202,Microsoft,microsoft.com,E-Commerce,USA,201-500,50M,LinkedIn
+C0203,Amazon,amazon.com,Consulting,UK,501-1000,100M,LinkedIn
+C0204,Adobe,adobe.com,Information Technology,Germany,1000-5000,500M,LinkedIn
+C0205,Oracle,oracle.com,Finance,Canada,5000+,1B,LinkedIn
+C0206,IBM,ibm.com,Healthcare,India,51-200,10M,LinkedIn
+C0207,Deloitte,deloitte.com,Marketing,USA,201-500,50M,LinkedIn
+C0208,EY,ey.com,Education,UK,501-1000,100M,LinkedIn
+C0209,PwC,pwc.com,E-Commerce,Germany,1000-5000,500M,LinkedIn
+C0210,KPMG,kpmg.com,Consulting,Canada,5000+,1B,LinkedIn
+C0211,Infosys,infosys.com,Information Technology,India,51-200,10M,LinkedIn
+C0212,Tata Consultancy Services,tcs.com,Finance,USA,201-500,50M,LinkedIn
+C0213,Accenture,accenture.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0214,Wipro,wipro.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0215,Zoho,zoho.com,Education,Canada,5000+,1B,LinkedIn
+C0216,Google,google.com,E-Commerce,India,51-200,10M,LinkedIn
+C0217,Microsoft,microsoft.com,Consulting,USA,201-500,50M,LinkedIn
+C0218,Amazon,amazon.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0219,Adobe,adobe.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0220,Oracle,oracle.com,Healthcare,Canada,5000+,1B,LinkedIn
+C0221,IBM,ibm.com,Marketing,India,51-200,10M,LinkedIn
+C0222,Deloitte,deloitte.com,Education,USA,201-500,50M,LinkedIn
+C0223,EY,ey.com,E-Commerce,UK,501-1000,100M,LinkedIn
+C0224,PwC,pwc.com,Consulting,Germany,1000-5000,500M,LinkedIn
+C0225,KPMG,kpmg.com,Information Technology,Canada,5000+,1B,LinkedIn
+C0226,Infosys,infosys.com,Finance,India,51-200,10M,LinkedIn
+C0227,Tata Consultancy Services,tcs.com,Healthcare,USA,201-500,50M,LinkedIn
+C0228,Accenture,accenture.com,Marketing,UK,501-1000,100M,LinkedIn
+C0229,Wipro,wipro.com,Education,Germany,1000-5000,500M,LinkedIn
+C0230,Zoho,zoho.com,E-Commerce,Canada,5000+,1B,LinkedIn
+C0231,Google,google.com,Consulting,India,51-200,10M,LinkedIn
+C0232,Microsoft,microsoft.com,Information Technology,USA,201-500,50M,LinkedIn
+C0233,Amazon,amazon.com,Finance,UK,501-1000,100M,LinkedIn
+C0234,Adobe,adobe.com,Healthcare,Germany,1000-5000,500M,LinkedIn
+C0235,Oracle,oracle.com,Marketing,Canada,5000+,1B,LinkedIn
+C0236,IBM,ibm.com,Education,India,51-200,10M,LinkedIn
+C0237,Deloitte,deloitte.com,E-Commerce,USA,201-500,50M,LinkedIn
+C0238,EY,ey.com,Consulting,UK,501-1000,100M,LinkedIn
+C0239,PwC,pwc.com,Information Technology,Germany,1000-5000,500M,LinkedIn
+C0240,KPMG,kpmg.com,Finance,Canada,5000+,1B,LinkedIn
+C0241,Infosys,infosys.com,Healthcare,India,51-200,10M,LinkedIn
+C0242,Tata Consultancy Services,tcs.com,Marketing,USA,201-500,50M,LinkedIn
+C0243,Accenture,accenture.com,Education,UK,501-1000,100M,LinkedIn
+C0244,Wipro,wipro.com,E-Commerce,Germany,1000-5000,500M,LinkedIn
+C0245,Zoho,zoho.com,Consulting,Canada,5000+,1B,LinkedIn
+C0246,Google,google.com,Information Technology,India,51-200,10M,LinkedIn
+C0247,Microsoft,microsoft.com,Finance,USA,201-500,50M,LinkedIn
+C0248,Amazon,amazon.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0249,Adobe,adobe.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0250,Oracle,oracle.com,Education,Canada,5000+,1B,LinkedIn
+C0251,IBM,ibm.com,E-Commerce,India,51-200,10M,LinkedIn
+C0252,Deloitte,deloitte.com,Consulting,USA,201-500,50M,LinkedIn
+C0253,EY,ey.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0254,PwC,pwc.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0255,KPMG,kpmg.com,Healthcare,Canada,5000+,1B,LinkedIn
+C0256,Infosys,infosys.com,Marketing,India,51-200,10M,LinkedIn
+C0257,Tata Consultancy Services,tcs.com,Education,USA,201-500,50M,LinkedIn
+C0258,Accenture,accenture.com,E-Commerce,UK,501-1000,100M,LinkedIn
+C0259,Wipro,wipro.com,Consulting,Germany,1000-5000,500M,LinkedIn
+C0260,Zoho,zoho.com,Information Technology,Canada,5000+,1B,LinkedIn
+C0261,Google,google.com,Finance,India,51-200,10M,LinkedIn
+C0262,Microsoft,microsoft.com,Healthcare,USA,201-500,50M,LinkedIn
+C0263,Amazon,amazon.com,Marketing,UK,501-1000,100M,LinkedIn
+C0264,Adobe,adobe.com,Education,Germany,1000-5000,500M,LinkedIn
+C0265,Oracle,oracle.com,E-Commerce,Canada,5000+,1B,LinkedIn
+C0266,IBM,ibm.com,Consulting,India,51-200,10M,LinkedIn
+C0267,Deloitte,deloitte.com,Information Technology,USA,201-500,50M,LinkedIn
+C0268,EY,ey.com,Finance,UK,501-1000,100M,LinkedIn
+C0269,PwC,pwc.com,Healthcare,Germany,1000-5000,500M,LinkedIn
+C0270,KPMG,kpmg.com,Marketing,Canada,5000+,1B,LinkedIn
+C0271,Infosys,infosys.com,Education,India,51-200,10M,LinkedIn
+C0272,Tata Consultancy Services,tcs.com,E-Commerce,USA,201-500,50M,LinkedIn
+C0273,Accenture,accenture.com,Consulting,UK,501-1000,100M,LinkedIn
+C0274,Wipro,wipro.com,Information Technology,Germany,1000-5000,500M,LinkedIn
+C0275,Zoho,zoho.com,Finance,Canada,5000+,1B,LinkedIn
+C0276,Google,google.com,Healthcare,India,51-200,10M,LinkedIn
+C0277,Microsoft,microsoft.com,Marketing,USA,201-500,50M,LinkedIn
+C0278,Amazon,amazon.com,Education,UK,501-1000,100M,LinkedIn
+C0279,Adobe,adobe.com,E-Commerce,Germany,1000-5000,500M,LinkedIn
+C0280,Oracle,oracle.com,Consulting,Canada,5000+,1B,LinkedIn
+C0281,IBM,ibm.com,Information Technology,India,51-200,10M,LinkedIn
+C0282,Deloitte,deloitte.com,Finance,USA,201-500,50M,LinkedIn
+C0283,EY,ey.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0284,PwC,pwc.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0285,KPMG,kpmg.com,Education,Canada,5000+,1B,LinkedIn
+C0286,Infosys,infosys.com,E-Commerce,India,51-200,10M,LinkedIn
+C0287,Tata Consultancy Services,tcs.com,Consulting,USA,201-500,50M,LinkedIn
+C0288,Accenture,accenture.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0289,Wipro,wipro.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0290,Zoho,zoho.com,Healthcare,Canada,5000+,1B,LinkedIn
+C0291,Google,google.com,Marketing,India,51-200,10M,LinkedIn
+C0292,Microsoft,microsoft.com,Education,USA,201-500,50M,LinkedIn
+C0293,Amazon,amazon.com,E-Commerce,UK,501-1000,100M,LinkedIn
+C0294,Adobe,adobe.com,Consulting,Germany,1000-5000,500M,LinkedIn
+C0295,Oracle,oracle.com,Information Technology,Canada,5000+,1B,LinkedIn
+C0296,IBM,ibm.com,Finance,India,51-200,10M,LinkedIn
+C0297,Deloitte,deloitte.com,Healthcare,USA,201-500,50M,LinkedIn
+C0298,EY,ey.com,Marketing,UK,501-1000,100M,LinkedIn
+C0299,PwC,pwc.com,Education,Germany,1000-5000,500M,LinkedIn
+C0300,KPMG,kpmg.com,E-Commerce,Canada,5000+,1B,LinkedIn
+C0301,Infosys,infosys.com,Consulting,India,51-200,10M,LinkedIn
+C0302,Tata Consultancy Services,tcs.com,Information Technology,USA,201-500,50M,LinkedIn
+C0303,Accenture,accenture.com,Finance,UK,501-1000,100M,LinkedIn
+C0304,Wipro,wipro.com,Healthcare,Germany,1000-5000,500M,LinkedIn
+C0305,Zoho,zoho.com,Marketing,Canada,5000+,1B,LinkedIn
+C0306,Google,google.com,Education,India,51-200,10M,LinkedIn
+C0307,Microsoft,microsoft.com,E-Commerce,USA,201-500,50M,LinkedIn
+C0308,Amazon,amazon.com,Consulting,UK,501-1000,100M,LinkedIn
+C0309,Adobe,adobe.com,Information Technology,Germany,1000-5000,500M,LinkedIn
+C0310,Oracle,oracle.com,Finance,Canada,5000+,1B,LinkedIn
+C0311,IBM,ibm.com,Healthcare,India,51-200,10M,LinkedIn
+C0312,Deloitte,deloitte.com,Marketing,USA,201-500,50M,LinkedIn
+C0313,EY,ey.com,Education,UK,501-1000,100M,LinkedIn
+C0314,PwC,pwc.com,E-Commerce,Germany,1000-5000,500M,LinkedIn
+C0315,KPMG,kpmg.com,Consulting,Canada,5000+,1B,LinkedIn
+C0316,Infosys,infosys.com,Information Technology,India,51-200,10M,LinkedIn
+C0317,Tata Consultancy Services,tcs.com,Finance,USA,201-500,50M,LinkedIn
+C0318,Accenture,accenture.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0319,Wipro,wipro.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0320,Zoho,zoho.com,Education,Canada,5000+,1B,LinkedIn
+C0321,Google,google.com,E-Commerce,India,51-200,10M,LinkedIn
+C0322,Microsoft,microsoft.com,Consulting,USA,201-500,50M,LinkedIn
+C0323,Amazon,amazon.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0324,Adobe,adobe.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0325,Oracle,oracle.com,Healthcare,Canada,5000+,1B,LinkedIn
+C0326,IBM,ibm.com,Marketing,India,51-200,10M,LinkedIn
+C0327,Deloitte,deloitte.com,Education,USA,201-500,50M,LinkedIn
+C0328,EY,ey.com,E-Commerce,UK,501-1000,100M,LinkedIn
+C0329,PwC,pwc.com,Consulting,Germany,1000-5000,500M,LinkedIn
+C0330,KPMG,kpmg.com,Information Technology,Canada,5000+,1B,LinkedIn
+C0331,Infosys,infosys.com,Finance,India,51-200,10M,LinkedIn
+C0332,Tata Consultancy Services,tcs.com,Healthcare,USA,201-500,50M,LinkedIn
+C0333,Accenture,accenture.com,Marketing,UK,501-1000,100M,LinkedIn
+C0334,Wipro,wipro.com,Education,Germany,1000-5000,500M,LinkedIn
+C0335,Zoho,zoho.com,E-Commerce,Canada,5000+,1B,LinkedIn
+C0336,Google,google.com,Consulting,India,51-200,10M,LinkedIn
+C0337,Microsoft,microsoft.com,Information Technology,USA,201-500,50M,LinkedIn
+C0338,Amazon,amazon.com,Finance,UK,501-1000,100M,LinkedIn
+C0339,Adobe,adobe.com,Healthcare,Germany,1000-5000,500M,LinkedIn
+C0340,Oracle,oracle.com,Marketing,Canada,5000+,1B,LinkedIn
+C0341,IBM,ibm.com,Education,India,51-200,10M,LinkedIn
+C0342,Deloitte,deloitte.com,E-Commerce,USA,201-500,50M,LinkedIn
+C0343,EY,ey.com,Consulting,UK,501-1000,100M,LinkedIn
+C0344,PwC,pwc.com,Information Technology,Germany,1000-5000,500M,LinkedIn
+C0345,KPMG,kpmg.com,Finance,Canada,5000+,1B,LinkedIn
+C0346,Infosys,infosys.com,Healthcare,India,51-200,10M,LinkedIn
+C0347,Tata Consultancy Services,tcs.com,Marketing,USA,201-500,50M,LinkedIn
+C0348,Accenture,accenture.com,Education,UK,501-1000,100M,LinkedIn
+C0349,Wipro,wipro.com,E-Commerce,Germany,1000-5000,500M,LinkedIn
+C0350,Zoho,zoho.com,Consulting,Canada,5000+,1B,LinkedIn
+C0351,Google,google.com,Information Technology,India,51-200,10M,LinkedIn
+C0352,Microsoft,microsoft.com,Finance,USA,201-500,50M,LinkedIn
+C0353,Amazon,amazon.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0354,Adobe,adobe.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0355,Oracle,oracle.com,Education,Canada,5000+,1B,LinkedIn
+C0356,IBM,ibm.com,E-Commerce,India,51-200,10M,LinkedIn
+C0357,Deloitte,deloitte.com,Consulting,USA,201-500,50M,LinkedIn
+C0358,EY,ey.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0359,PwC,pwc.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0360,KPMG,kpmg.com,Healthcare,Canada,5000+,1B,LinkedIn
+C0361,Infosys,infosys.com,Marketing,India,51-200,10M,LinkedIn
+C0362,Tata Consultancy Services,tcs.com,Education,USA,201-500,50M,LinkedIn
+C0363,Accenture,accenture.com,E-Commerce,UK,501-1000,100M,LinkedIn
+C0364,Wipro,wipro.com,Consulting,Germany,1000-5000,500M,LinkedIn
+C0365,Zoho,zoho.com,Information Technology,Canada,5000+,1B,LinkedIn
+C0366,Google,google.com,Finance,India,51-200,10M,LinkedIn
+C0367,Microsoft,microsoft.com,Healthcare,USA,201-500,50M,LinkedIn
+C0368,Amazon,amazon.com,Marketing,UK,501-1000,100M,LinkedIn
+C0369,Adobe,adobe.com,Education,Germany,1000-5000,500M,LinkedIn
+C0370,Oracle,oracle.com,E-Commerce,Canada,5000+,1B,LinkedIn
+C0371,IBM,ibm.com,Consulting,India,51-200,10M,LinkedIn
+C0372,Deloitte,deloitte.com,Information Technology,USA,201-500,50M,LinkedIn
+C0373,EY,ey.com,Finance,UK,501-1000,100M,LinkedIn
+C0374,PwC,pwc.com,Healthcare,Germany,1000-5000,500M,LinkedIn
+C0375,KPMG,kpmg.com,Marketing,Canada,5000+,1B,LinkedIn
+C0376,Infosys,infosys.com,Education,India,51-200,10M,LinkedIn
+C0377,Tata Consultancy Services,tcs.com,E-Commerce,USA,201-500,50M,LinkedIn
+C0378,Accenture,accenture.com,Consulting,UK,501-1000,100M,LinkedIn
+C0379,Wipro,wipro.com,Information Technology,Germany,1000-5000,500M,LinkedIn
+C0380,Zoho,zoho.com,Finance,Canada,5000+,1B,LinkedIn
+C0381,Google,google.com,Healthcare,India,51-200,10M,LinkedIn
+C0382,Microsoft,microsoft.com,Marketing,USA,201-500,50M,LinkedIn
+C0383,Amazon,amazon.com,Education,UK,501-1000,100M,LinkedIn
+C0384,Adobe,adobe.com,E-Commerce,Germany,1000-5000,500M,LinkedIn
+C0385,Oracle,oracle.com,Consulting,Canada,5000+,1B,LinkedIn
+C0386,IBM,ibm.com,Information Technology,India,51-200,10M,LinkedIn
+C0387,Deloitte,deloitte.com,Finance,USA,201-500,50M,LinkedIn
+C0388,EY,ey.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0389,PwC,pwc.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0390,KPMG,kpmg.com,Education,Canada,5000+,1B,LinkedIn
+C0391,Infosys,infosys.com,E-Commerce,India,51-200,10M,LinkedIn
+C0392,Tata Consultancy Services,tcs.com,Consulting,USA,201-500,50M,LinkedIn
+C0393,Accenture,accenture.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0394,Wipro,wipro.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0395,Zoho,zoho.com,Healthcare,Canada,5000+,1B,LinkedIn
+C0396,Google,google.com,Marketing,India,51-200,10M,LinkedIn
+C0397,Microsoft,microsoft.com,Education,USA,201-500,50M,LinkedIn
+C0398,Amazon,amazon.com,E-Commerce,UK,501-1000,100M,LinkedIn
+C0399,Adobe,adobe.com,Consulting,Germany,1000-5000,500M,LinkedIn
+C0400,Oracle,oracle.com,Information Technology,Canada,5000+,1B,LinkedIn
+C0401,IBM,ibm.com,Finance,India,51-200,10M,LinkedIn
+C0402,Deloitte,deloitte.com,Healthcare,USA,201-500,50M,LinkedIn
+C0403,EY,ey.com,Marketing,UK,501-1000,100M,LinkedIn
+C0404,PwC,pwc.com,Education,Germany,1000-5000,500M,LinkedIn
+C0405,KPMG,kpmg.com,E-Commerce,Canada,5000+,1B,LinkedIn
+C0406,Infosys,infosys.com,Consulting,India,51-200,10M,LinkedIn
+C0407,Tata Consultancy Services,tcs.com,Information Technology,USA,201-500,50M,LinkedIn
+C0408,Accenture,accenture.com,Finance,UK,501-1000,100M,LinkedIn
+C0409,Wipro,wipro.com,Healthcare,Germany,1000-5000,500M,LinkedIn
+C0410,Zoho,zoho.com,Marketing,Canada,5000+,1B,LinkedIn
+C0411,Google,google.com,Education,India,51-200,10M,LinkedIn
+C0412,Microsoft,microsoft.com,E-Commerce,USA,201-500,50M,LinkedIn
+C0413,Amazon,amazon.com,Consulting,UK,501-1000,100M,LinkedIn
+C0414,Adobe,adobe.com,Information Technology,Germany,1000-5000,500M,LinkedIn
+C0415,Oracle,oracle.com,Finance,Canada,5000+,1B,LinkedIn
+C0416,IBM,ibm.com,Healthcare,India,51-200,10M,LinkedIn
+C0417,Deloitte,deloitte.com,Marketing,USA,201-500,50M,LinkedIn
+C0418,EY,ey.com,Education,UK,501-1000,100M,LinkedIn
+C0419,PwC,pwc.com,E-Commerce,Germany,1000-5000,500M,LinkedIn
+C0420,KPMG,kpmg.com,Consulting,Canada,5000+,1B,LinkedIn
+C0421,Infosys,infosys.com,Information Technology,India,51-200,10M,LinkedIn
+C0422,Tata Consultancy Services,tcs.com,Finance,USA,201-500,50M,LinkedIn
+C0423,Accenture,accenture.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0424,Wipro,wipro.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0425,Zoho,zoho.com,Education,Canada,5000+,1B,LinkedIn
+C0426,Google,google.com,E-Commerce,India,51-200,10M,LinkedIn
+C0427,Microsoft,microsoft.com,Consulting,USA,201-500,50M,LinkedIn
+C0428,Amazon,amazon.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0429,Adobe,adobe.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0430,Oracle,oracle.com,Healthcare,Canada,5000+,1B,LinkedIn
+C0431,IBM,ibm.com,Marketing,India,51-200,10M,LinkedIn
+C0432,Deloitte,deloitte.com,Education,USA,201-500,50M,LinkedIn
+C0433,EY,ey.com,E-Commerce,UK,501-1000,100M,LinkedIn
+C0434,PwC,pwc.com,Consulting,Germany,1000-5000,500M,LinkedIn
+C0435,KPMG,kpmg.com,Information Technology,Canada,5000+,1B,LinkedIn
+C0436,Infosys,infosys.com,Finance,India,51-200,10M,LinkedIn
+C0437,Tata Consultancy Services,tcs.com,Healthcare,USA,201-500,50M,LinkedIn
+C0438,Accenture,accenture.com,Marketing,UK,501-1000,100M,LinkedIn
+C0439,Wipro,wipro.com,Education,Germany,1000-5000,500M,LinkedIn
+C0440,Zoho,zoho.com,E-Commerce,Canada,5000+,1B,LinkedIn
+C0441,Google,google.com,Consulting,India,51-200,10M,LinkedIn
+C0442,Microsoft,microsoft.com,Information Technology,USA,201-500,50M,LinkedIn
+C0443,Amazon,amazon.com,Finance,UK,501-1000,100M,LinkedIn
+C0444,Adobe,adobe.com,Healthcare,Germany,1000-5000,500M,LinkedIn
+C0445,Oracle,oracle.com,Marketing,Canada,5000+,1B,LinkedIn
+C0446,IBM,ibm.com,Education,India,51-200,10M,LinkedIn
+C0447,Deloitte,deloitte.com,E-Commerce,USA,201-500,50M,LinkedIn
+C0448,EY,ey.com,Consulting,UK,501-1000,100M,LinkedIn
+C0449,PwC,pwc.com,Information Technology,Germany,1000-5000,500M,LinkedIn
+C0450,KPMG,kpmg.com,Finance,Canada,5000+,1B,LinkedIn
+C0451,Infosys,infosys.com,Healthcare,India,51-200,10M,LinkedIn
+C0452,Tata Consultancy Services,tcs.com,Marketing,USA,201-500,50M,LinkedIn
+C0453,Accenture,accenture.com,Education,UK,501-1000,100M,LinkedIn
+C0454,Wipro,wipro.com,E-Commerce,Germany,1000-5000,500M,LinkedIn
+C0455,Zoho,zoho.com,Consulting,Canada,5000+,1B,LinkedIn
+C0456,Google,google.com,Information Technology,India,51-200,10M,LinkedIn
+C0457,Microsoft,microsoft.com,Finance,USA,201-500,50M,LinkedIn
+C0458,Amazon,amazon.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0459,Adobe,adobe.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0460,Oracle,oracle.com,Education,Canada,5000+,1B,LinkedIn
+C0461,IBM,ibm.com,E-Commerce,India,51-200,10M,LinkedIn
+C0462,Deloitte,deloitte.com,Consulting,USA,201-500,50M,LinkedIn
+C0463,EY,ey.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0464,PwC,pwc.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0465,KPMG,kpmg.com,Healthcare,Canada,5000+,1B,LinkedIn
+C0466,Infosys,infosys.com,Marketing,India,51-200,10M,LinkedIn
+C0467,Tata Consultancy Services,tcs.com,Education,USA,201-500,50M,LinkedIn
+C0468,Accenture,accenture.com,E-Commerce,UK,501-1000,100M,LinkedIn
+C0469,Wipro,wipro.com,Consulting,Germany,1000-5000,500M,LinkedIn
+C0470,Zoho,zoho.com,Information Technology,Canada,5000+,1B,LinkedIn
+C0471,Google,google.com,Finance,India,51-200,10M,LinkedIn
+C0472,Microsoft,microsoft.com,Healthcare,USA,201-500,50M,LinkedIn
+C0473,Amazon,amazon.com,Marketing,UK,501-1000,100M,LinkedIn
+C0474,Adobe,adobe.com,Education,Germany,1000-5000,500M,LinkedIn
+C0475,Oracle,oracle.com,E-Commerce,Canada,5000+,1B,LinkedIn
+C0476,IBM,ibm.com,Consulting,India,51-200,10M,LinkedIn
+C0477,Deloitte,deloitte.com,Information Technology,USA,201-500,50M,LinkedIn
+C0478,EY,ey.com,Finance,UK,501-1000,100M,LinkedIn
+C0479,PwC,pwc.com,Healthcare,Germany,1000-5000,500M,LinkedIn
+C0480,KPMG,kpmg.com,Marketing,Canada,5000+,1B,LinkedIn
+C0481,Infosys,infosys.com,Education,India,51-200,10M,LinkedIn
+C0482,Tata Consultancy Services,tcs.com,E-Commerce,USA,201-500,50M,LinkedIn
+C0483,Accenture,accenture.com,Consulting,UK,501-1000,100M,LinkedIn
+C0484,Wipro,wipro.com,Information Technology,Germany,1000-5000,500M,LinkedIn
+C0485,Zoho,zoho.com,Finance,Canada,5000+,1B,LinkedIn
+C0486,Google,google.com,Healthcare,India,51-200,10M,LinkedIn
+C0487,Microsoft,microsoft.com,Marketing,USA,201-500,50M,LinkedIn
+C0488,Amazon,amazon.com,Education,UK,501-1000,100M,LinkedIn
+C0489,Adobe,adobe.com,E-Commerce,Germany,1000-5000,500M,LinkedIn
+C0490,Oracle,oracle.com,Consulting,Canada,5000+,1B,LinkedIn
+C0491,IBM,ibm.com,Information Technology,India,51-200,10M,LinkedIn
+C0492,Deloitte,deloitte.com,Finance,USA,201-500,50M,LinkedIn
+C0493,EY,ey.com,Healthcare,UK,501-1000,100M,LinkedIn
+C0494,PwC,pwc.com,Marketing,Germany,1000-5000,500M,LinkedIn
+C0495,KPMG,kpmg.com,Education,Canada,5000+,1B,LinkedIn
+C0496,Infosys,infosys.com,E-Commerce,India,51-200,10M,LinkedIn
+C0497,Tata Consultancy Services,tcs.com,Consulting,USA,201-500,50M,LinkedIn
+C0498,Accenture,accenture.com,Information Technology,UK,501-1000,100M,LinkedIn
+C0499,Wipro,wipro.com,Finance,Germany,1000-5000,500M,LinkedIn
+C0500,Zoho,zoho.com,Healthcare,Canada,5000+,1B,LinkedIn
