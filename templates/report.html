@@ -1,0 +1,269 @@
+{% extends "base.html" %}
+
+{% block title %}QA Report - Data Quality Guardian{% endblock %}
+
+{% block content %}
+<div class="container">
+    <!-- Report Header -->
+    <section class="report-header">
+        <div class="header-content">
+            <h1>Data Quality Report</h1>
+            <p>Generated: {{ job.report.timestamp }}</p>
+        </div>
+        <a href="{{ url_for('results', job_id=job.id) }}" class="btn btn-secondary">Back to Results</a>
+    </section>
+
+    <!-- Summary Section -->
+    <section class="report-summary">
+        <div class="summary-card glass-card">
+            <h2>Executive Summary</h2>
+            <div class="summary-grid">
+                <div class="summary-item">
+                    <label>File Processed</label>
+                    <value>{{ job.filename }}</value>
+                </div>
+                <div class="summary-item">
+                    <label>Data Type</label>
+                    <value>{{ job.data_type|capitalize }} Data</value>
+                </div>
+                <div class="summary-item">
+                    <label>Total Records</label>
+                    <value>{{ job.report.total_records }}</value>
+                </div>
+                <div class="summary-item">
+                    <label>Quality Score</label>
+                    {% if job.report.data_quality_score >= 70 %}
+                    <value class="score-good">{{ job.report.data_quality_score }}%</value>
+                    {% elif job.report.data_quality_score >= 40 %}
+                    <value class="score-medium">{{ job.report.data_quality_score }}%</value>
+                    {% else %}
+                    <value class="score-poor">{{ job.report.data_quality_score }}%</value>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Null Detection Details -->
+    <section class="report-section">
+        <div class="section-card glass-card">
+            <div class="section-header">
+                <h2>Null Detection Results</h2>
+                <span class="badge badge-blue">Rule-Based</span>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric">
+                    <div class="metric-value">{{ job.report.null_detection.total_records }}</div>
+                    <div class="metric-label">Records Analyzed</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">{{ job.report.null_detection.clean_records }}</div>
+                    <div class="metric-label">Clean Records</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">{{ job.report.null_detection.null_records }}</div>
+                    <div class="metric-label">Null Records</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">{{ job.report.null_detection.null_percentage }}%</div>
+                    <div class="metric-label">Null Rate</div>
+                </div>
+            </div>
+
+            {% if job.report.null_detection.null_by_field %}
+            <div class="detail-table">
+                <h3>Null Values by Field</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Field</th>
+                            <th>Null Count</th>
+                            <th>Visualization</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for field, count in job.report.null_detection.null_by_field.items() %}
+                        <tr>
+                            <td>{{ field }}</td>
+                            <td>{{ count }}</td>
+                            <td>
+                                <div class="bar-chart">
+                                    {% set pct = (count / job.report.null_detection.total_records * 100)|round(1) %}
+                                    <div class="bar-fill" style="width: {{ pct }}%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% endif %}
+
+            <div class="rules-used">
+                <h4>Fields Checked:</h4>
+                <div class="tags">
+                    {% for field in job.report.null_detection.required_fields_checked %}
+                    <span class="tag">{{ field }}</span>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Duplicate Detection Details -->
+    <section class="report-section">
+        <div class="section-card glass-card">
+            <div class="section-header">
+                <h2>Duplicate Detection Results</h2>
+                <span class="badge badge-blue">Rule-Based</span>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric">
+                    <div class="metric-value">{{ job.report.duplicate_detection.unique_records }}</div>
+                    <div class="metric-label">Unique Records</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">{{ job.report.duplicate_detection.duplicate_records }}</div>
+                    <div class="metric-label">Duplicates Found</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">{{ job.report.duplicate_detection.duplicate_groups }}</div>
+                    <div class="metric-label">Duplicate Groups</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">{{ job.report.duplicate_detection.duplicate_percentage }}%</div>
+                    <div class="metric-label">Duplicate Rate</div>
+                </div>
+            </div>
+
+            <div class="detection-methods">
+                <div class="method-card">
+                    <h4>Exact Matches</h4>
+                    <p class="method-value">{{ job.report.duplicate_detection.exact_matches }}</p>
+                    <p class="method-desc">Based on identical key fields</p>
+                </div>
+                <div class="method-card">
+                    <h4>Fuzzy Matches</h4>
+                    <p class="method-value">{{ job.report.duplicate_detection.fuzzy_matches }}</p>
+                    <p class="method-desc">Similarity threshold: {{ job.report.duplicate_detection.similarity_threshold
+                        }}%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Validation Details -->
+    <section class="report-section">
+        <div class="section-card glass-card">
+            <div class="section-header">
+                <h2>Data Validation Results</h2>
+                <span class="badge badge-blue">Rule-Based</span>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric">
+                    <div class="metric-value">{{ job.report.validation.total_records }}</div>
+                    <div class="metric-label">Records Validated</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">{{ job.report.validation.records_with_issues }}</div>
+                    <div class="metric-label">Records with Issues</div>
+                </div>
+            </div>
+
+            {% if job.report.validation.issues_by_type %}
+            <div class="detail-table">
+                <h3>Validation Issues by Type</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Issue Type</th>
+                            <th>Count</th>
+                            <th>Impact</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for issue_type, count in job.report.validation.issues_by_type.items() %}
+                        <tr>
+                            <td>
+                                {% if 'email' in issue_type %}📧{% elif 'phone' in issue_type %}📞{% elif 'domain' in
+                                issue_type %}🌐{% elif 'website' in issue_type %}🔗{% else %}📝{% endif %}
+                                {{ issue_type.replace('_', ' ').title() }}
+                            </td>
+                            <td>{{ count }}</td>
+                            <td>
+                                <div class="bar-chart">
+                                    {% set pct = (count / job.report.validation.total_records * 100)|round(1) %}
+                                    <div class="bar-fill bar-warning" style="width: {{ pct }}%"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% else %}
+            <p class="no-issues">All validations passed!</p>
+            {% endif %}
+        </div>
+    </section>
+
+    <!-- LLM Processing Details -->
+    <section class="report-section">
+        <div class="section-card glass-card">
+            <div class="section-header">
+                <h2>LLM Processing Results</h2>
+                <span class="badge badge-purple">AI-Powered</span>
+            </div>
+
+            <div class="llm-status">
+                <div class="status-item">
+                    <label>LLM Status</label>
+                    {% if job.report.llm_status.is_configured %}
+                    <value class="status-active">Active</value>
+                    {% else %}
+                    <value class="status-inactive">Fallback Mode</value>
+                    {% endif %}
+                </div>
+                <div class="status-item">
+                    <label>Model</label>
+                    <value>{{ job.report.llm_status.model if job.report.llm_status.model else 'Rule-based fallback' }}
+                    </value>
+                </div>
+            </div>
+
+            <div class="correction-summary">
+                <div class="correction-stat">
+                    <div class="correction-count">{{ job.report.llm_corrections.job_mappings|length }}</div>
+                    <div class="correction-label">Job Mappings</div>
+                </div>
+                <div class="correction-stat">
+                    <div class="correction-count">{{ job.report.llm_corrections.industry_standardizations|length }}
+                    </div>
+                    <div class="correction-label">Industry Fixes</div>
+                </div>
+                <div class="correction-stat">
+                    <div class="correction-count">{{ job.report.llm_corrections.company_standardizations|length }}</div>
+                    <div class="correction-label">Company Fixes</div>
+                </div>
+                <div class="correction-stat">
+                    <div class="correction-count">{{ job.report.llm_corrections.domain_corrections|length }}</div>
+                    <div class="correction-label">Domain Fixes</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="report-actions">
+        <a href="{{ url_for('download', file_type='report', job_id=job.id) }}" class="btn btn-primary btn-lg">
+            Download Full Report (JSON)
+        </a>
+        <a href="{{ url_for('download', file_type='cleaned', job_id=job.id) }}" class="btn btn-secondary btn-lg">
+            Download Cleaned Data
+        </a>
+    </section>
+</div>
+{% endblock %}

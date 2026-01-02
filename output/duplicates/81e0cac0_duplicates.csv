@@ -1,0 +1,201 @@
+company_id,company_name,domain,industry,country,size,revenue,source,_duplicate_of,_match_type,_match_field,_similarity
+C021,Infosys,infosys.com,Information Technology,India,500-1000,,Website,0,exact,domain,100
+C031,Infosys,infosys.com,Human Resources,India,1000-5000,1B,Vendor,0,exact,domain,100
+C051,Infosys,infosys.com,Information Technology,India,5000-10000,5B,Website,0,exact,domain,100
+C061,Infosys,infosys.com,Information Technology,India,5000-10000,,Vendor,0,exact,domain,100
+C071,Infosys Ltd,infosys.com,Finance,India,10000+,1B,Website,0,exact,domain,100
+C081,Infosys,infosys.com,Marketing,India,1000-5000,10B,CRM,0,exact,domain,100
+C091,Infosys,infosys.com,Information Technology,India,1000-5000,500M,Vendor,0,exact,domain,100
+C101,Infosys,infosys.com,Information Technology,India,10000+,1B,Vendor,0,exact,domain,100
+C111,Infosys,infosys.com,Information Technology,India,1000-5000,500M,CRM,0,exact,domain,100
+C121,Infosys,infosys.com,Information Technology,India,1000-5000,1B,CRM,0,exact,domain,100
+C131,Infosys,infosys.com,Information Technology,India,5000-10000,,CRM,0,exact,domain,100
+C151,Infosys Ltd,infosys.com,Information Technology,India,500-1000,5B,CRM,0,exact,domain,100
+C161,Infosys,infosys.com,Information Technology,India,10000+,5B,CRM,0,exact,domain,100
+C171,Infosys,infosys.com,Information Technology,India,500-1000,,Website,0,exact,domain,100
+C181,Infosys,infosys.com,Information Technology,India,10000+,500M,Website,0,exact,domain,100
+C191,Infosys,infosys.com,Information Technology,India,1000-5000,5B,CRM,0,exact,domain,100
+C201,Infosys,infosys.com,Information Technology,India,10000+,10B,Website,0,exact,domain,100
+C211,Infosys,infosys.com,Sales,India,1000-5000,500M,Website,0,exact,domain,100
+C012,TCS,tcs.com,Information Technology,India,5000-10000,5B,Vendor,1,exact,domain,100
+C022,TCS,tcs.com,Information Technology,India,1000-5000,,Vendor,1,exact,domain,100
+C032,TCS Ltd,tcs.com,Information Technology,India,5000-10000,,CRM,1,exact,domain,100
+C042,TCS Ltd,tcs.com,Sales,India,10000+,10B,Website,1,exact,domain,100
+C052,TCS,tcs.com,Finance,India,500-1000,500M,Website,1,exact,domain,100
+C062,TCS,tcs.com,Information Technology,India,10000+,500M,Website,1,exact,domain,100
+C082,TCS Ltd,tcs.com,Information Technology,India,10000+,,Vendor,1,exact,domain,100
+C092,TCS,tcs.com,Information Technology,India,5000-10000,,Vendor,1,exact,domain,100
+C112,TCS Ltd,tcs.com,Information Technology,India,5000-10000,10B,CRM,1,exact,domain,100
+C122,TCS,tcs.com,Sales,India,10000+,1B,Website,1,exact,domain,100
+C132,TCS,tcs.com,Information Technology,India,1000-5000,500M,Website,1,exact,domain,100
+C142,TCS,tcs.com,Information Technology,India,5000-10000,5B,Vendor,1,exact,domain,100
+C152,TCS,tcs.com,Finance,India,5000-10000,500M,CRM,1,exact,domain,100
+C162,TCS Ltd,tcs.com,Information Technology,India,1000-5000,10B,CRM,1,exact,domain,100
+C172,TCS,tcs.com,Finance,India,1000-5000,,Website,1,exact,domain,100
+C182,TCS Ltd,tcs.com,Information Technology,India,1000-5000,,Vendor,1,exact,domain,100
+C192,TCS,tcs.com,Finance,India,5000-10000,1B,Vendor,1,exact,domain,100
+C202,TCS,tcs.com,Information Technology,India,5000-10000,500M,CRM,1,exact,domain,100
+C013,Accenture Ltd,accenture.com,Human Resources,USA,10000+,5B,CRM,2,exact,domain,100
+C023,Accenture Ltd,accenture.com,Consulting,USA,1000-5000,,Website,2,exact,domain,100
+C033,Accenture,accenture.com,Human Resources,USA,5000-10000,5B,CRM,2,exact,domain,100
+C043,Accenture Ltd,accenture.com,Human Resources,USA,10000+,,Vendor,2,exact,domain,100
+C053,Accenture,accenture.com,Finance,USA,500-1000,10B,Website,2,exact,domain,100
+C063,Accenture,accenture.com,Information Technology,USA,10000+,,Website,2,exact,domain,100
+C073,Accenture,accenture.com,Marketing,USA,5000-10000,,CRM,2,exact,domain,100
+C083,Accenture Ltd,accenture.com,Consulting,USA,5000-10000,10B,Vendor,2,exact,domain,100
+C093,Accenture,accenture.com,Consulting,USA,5000-10000,500M,Website,2,exact,domain,100
+C103,Accenture,accenture.com,Consulting,USA,5000-10000,5B,Vendor,2,exact,domain,100
+C113,Accenture,accenture.com,Consulting,USA,5000-10000,5B,Vendor,2,exact,domain,100
+C123,Accenture,accenture.com,Consulting,USA,500-1000,10B,Vendor,2,exact,domain,100
+C133,Accenture Ltd,accenture.com,Information Technology,USA,5000-10000,1B,Website,2,exact,domain,100
+C153,Accenture,accenture.com,Consulting,USA,1000-5000,500M,Website,2,exact,domain,100
+C163,Accenture,accenture.com,Consulting,USA,10000+,,Website,2,exact,domain,100
+C173,Accenture,accenture.com,Finance,USA,10000+,,CRM,2,exact,domain,100
+C183,Accenture,accenture.com,Consulting,USA,5000-10000,1B,Website,2,exact,domain,100
+C193,Accenture,accenture.com,Consulting,USA,500-1000,10B,CRM,2,exact,domain,100
+C203,Accenture,accenture.com,Finance,USA,10000+,,Vendor,2,exact,domain,100
+C213,Accenture,accenture.com,Consulting,USA,500-1000,5B,CRM,2,exact,domain,100
+C014,HDFC Bank,hdfcbank.com,Finance,India,500-1000,5B,Vendor,3,exact,domain,100
+C024,HDFC Bank,hdfcbank.com,Finance,India,500-1000,500M,Website,3,exact,domain,100
+C034,HDFC Bank,hdfcbank.com,Finance,India,500-1000,,Website,3,exact,domain,100
+C044,HDFC Bank,hdfcbank.com,Finance,India,10000+,10B,Vendor,3,exact,domain,100
+C074,HDFC Bank,hdfcbank.com,Finance,India,10000+,1B,CRM,3,exact,domain,100
+C084,HDFC Bank Ltd,hdfcbank.com,Finance,India,5000-10000,,Website,3,exact,domain,100
+C094,HDFC Bank,hdfcbank.com,Finance,India,500-1000,5B,CRM,3,exact,domain,100
+C104,HDFC Bank,hdfcbank.com,Finance,India,5000-10000,,Vendor,3,exact,domain,100
+C114,HDFC Bank Ltd,hdfcbank.com,Sales,India,5000-10000,10B,Website,3,exact,domain,100
+C124,HDFC Bank Ltd,hdfcbank.com,Marketing,India,10000+,1B,Website,3,exact,domain,100
+C134,HDFC Bank,hdfcbank.com,Marketing,India,500-1000,10B,CRM,3,exact,domain,100
+C144,HDFC Bank,hdfcbank.com,Information Technology,India,500-1000,10B,CRM,3,exact,domain,100
+C154,HDFC Bank Ltd,hdfcbank.com,Finance,India,5000-10000,10B,CRM,3,exact,domain,100
+C164,HDFC Bank,hdfcbank.com,Sales,India,500-1000,10B,Website,3,exact,domain,100
+C174,HDFC Bank,hdfcbank.com,Finance,India,500-1000,500M,Website,3,exact,domain,100
+C184,HDFC Bank,hdfcbank.com,Finance,India,1000-5000,10B,Vendor,3,exact,domain,100
+C194,HDFC Bank Ltd,hdfcbank.com,Marketing,India,1000-5000,,Website,3,exact,domain,100
+C204,HDFC Bank,hdfcbank.com,Finance,India,1000-5000,10B,CRM,3,exact,domain,100
+C214,HDFC Bank Ltd,hdfcbank.com,Information Technology,India,1000-5000,,Vendor,3,exact,domain,100
+C015,ICICI Bank,icicibank.com,Finance,India,500-1000,1B,Vendor,4,exact,domain,100
+C025,ICICI Bank,icicibank.com,Healthcare,India,5000-10000,10B,Website,4,exact,domain,100
+C035,ICICI Bank Ltd,icicibank.com,Finance,India,1000-5000,1B,CRM,4,exact,domain,100
+C045,ICICI Bank Ltd,icicibank.com,Sales,India,1000-5000,,Website,4,exact,domain,100
+C055,ICICI Bank,icicibank.com,Finance,India,5000-10000,,CRM,4,exact,domain,100
+C065,ICICI Bank,icicibank.com,Sales,India,1000-5000,500M,CRM,4,exact,domain,100
+C075,ICICI Bank,icicibank.com,Finance,India,5000-10000,1B,CRM,4,exact,domain,100
+C095,ICICI Bank,icicibank.com,Finance,India,500-1000,500M,Website,4,exact,domain,100
+C105,ICICI Bank,icicibank.com,Finance,India,5000-10000,10B,CRM,4,exact,domain,100
+C125,ICICI Bank,icicibank.com,Marketing,India,500-1000,10B,Vendor,4,exact,domain,100
+C135,ICICI Bank,icicibank.com,Finance,India,500-1000,,Vendor,4,exact,domain,100
+C145,ICICI Bank,icicibank.com,Finance,India,500-1000,1B,Vendor,4,exact,domain,100
+C165,ICICI Bank,icicibank.com,Healthcare,India,10000+,1B,Vendor,4,exact,domain,100
+C175,ICICI Bank,icicibank.com,Finance,India,1000-5000,5B,Website,4,exact,domain,100
+C185,ICICI Bank Ltd,icicibank.com,Human Resources,India,1000-5000,5B,CRM,4,exact,domain,100
+C195,ICICI Bank,icicibank.com,Finance,India,1000-5000,10B,CRM,4,exact,domain,100
+C205,ICICI Bank,icicibank.com,Finance,India,5000-10000,1B,Vendor,4,exact,domain,100
+C016,Apollo Hospitals,apollohospitals.com,Healthcare,India,1000-5000,5B,Website,5,exact,domain,100
+C026,Apollo Hospitals,apollohospitals.com,Healthcare,India,10000+,5B,Vendor,5,exact,domain,100
+C036,Apollo Hospitals Ltd,apollohospitals.com,Human Resources,India,10000+,10B,CRM,5,exact,domain,100
+C046,Apollo Hospitals Ltd,apollohospitals.com,Healthcare,India,1000-5000,500M,Vendor,5,exact,domain,100
+C056,Apollo Hospitals,apollohospitals.com,Healthcare,India,1000-5000,1B,Vendor,5,exact,domain,100
+C066,Apollo Hospitals,apollohospitals.com,Marketing,India,10000+,5B,Website,5,exact,domain,100
+C076,Apollo Hospitals,apollohospitals.com,Healthcare,India,1000-5000,10B,Vendor,5,exact,domain,100
+C086,Apollo Hospitals,apollohospitals.com,Healthcare,India,10000+,,CRM,5,exact,domain,100
+C096,Apollo Hospitals Ltd,apollohospitals.com,Healthcare,India,500-1000,500M,Website,5,exact,domain,100
+C106,Apollo Hospitals,apollohospitals.com,Healthcare,India,10000+,10B,Vendor,5,exact,domain,100
+C116,Apollo Hospitals Ltd,apollohospitals.com,Healthcare,India,500-1000,5B,Vendor,5,exact,domain,100
+C126,Apollo Hospitals Ltd,apollohospitals.com,Healthcare,India,1000-5000,10B,CRM,5,exact,domain,100
+C136,Apollo Hospitals Ltd,apollohospitals.com,Healthcare,India,10000+,5B,CRM,5,exact,domain,100
+C146,Apollo Hospitals,apollohospitals.com,Healthcare,India,1000-5000,,Vendor,5,exact,domain,100
+C156,Apollo Hospitals,apollohospitals.com,Healthcare,India,5000-10000,10B,Vendor,5,exact,domain,100
+C166,Apollo Hospitals,apollohospitals.com,Healthcare,India,1000-5000,1B,CRM,5,exact,domain,100
+C176,Apollo Hospitals,apollohospitals.com,Healthcare,India,10000+,,CRM,5,exact,domain,100
+C186,Apollo Hospitals,apollohospitals.com,Healthcare,India,5000-10000,,Vendor,5,exact,domain,100
+C196,Apollo Hospitals,apollohospitals.com,Healthcare,India,10000+,,CRM,5,exact,domain,100
+C206,Apollo Hospitals,apollohospitals.com,Healthcare,India,10000+,1B,CRM,5,exact,domain,100
+C077,Fortis Healthcare,fortishealthcare.co,Healthcare,India,10000+,10B,Vendor,6,exact,domain,100
+C157,Fortis Healthcare,fortishealthcare.co,Healthcare,India,1000-5000,5B,Vendor,6,exact,domain,100
+C018,Wipro,wipro.com,Information Technology,India,10000+,10B,CRM,7,exact,domain,100
+C028,Wipro Ltd,wipro.com,Marketing,India,5000-10000,500M,CRM,7,exact,domain,100
+C038,Wipro Ltd,wipro.com,Finance,India,5000-10000,,CRM,7,exact,domain,100
+C048,Wipro,wipro.com,Information Technology,India,5000-10000,1B,CRM,7,exact,domain,100
+C058,Wipro,wipro.com,Information Technology,India,1000-5000,1B,CRM,7,exact,domain,100
+C068,Wipro,wipro.com,Information Technology,India,500-1000,1B,Vendor,7,exact,domain,100
+C078,Wipro,wipro.com,Healthcare,India,5000-10000,500M,CRM,7,exact,domain,100
+C088,Wipro,wipro.com,Information Technology,India,1000-5000,10B,Website,7,exact,domain,100
+C098,Wipro Ltd,wipro.com,Information Technology,India,5000-10000,10B,Website,7,exact,domain,100
+C118,Wipro Ltd,wipro.com,Healthcare,India,1000-5000,1B,CRM,7,exact,domain,100
+C128,Wipro,wipro.com,Information Technology,India,5000-10000,5B,CRM,7,exact,domain,100
+C138,Wipro,wipro.com,Information Technology,India,500-1000,5B,CRM,7,exact,domain,100
+C148,Wipro,wipro.com,Marketing,India,5000-10000,,Vendor,7,exact,domain,100
+C168,Wipro,wipro.com,Information Technology,India,1000-5000,10B,CRM,7,exact,domain,100
+C178,Wipro Ltd,wipro.com,Information Technology,India,5000-10000,,Vendor,7,exact,domain,100
+C188,Wipro,wipro.com,Information Technology,India,10000+,10B,Website,7,exact,domain,100
+C198,Wipro Ltd,wipro.com,Information Technology,India,500-1000,500M,Website,7,exact,domain,100
+C208,Wipro,wipro.com,Human Resources,India,10000+,5B,Vendor,7,exact,domain,100
+C218,Wipro,wipro.com,Information Technology,India,500-1000,500M,Website,7,exact,domain,100
+C019,Zoho,zoho.com,Information Technology,India,5000-10000,1B,Website,8,exact,domain,100
+C029,Zoho,zoho.com,Information Technology,India,500-1000,500M,Vendor,8,exact,domain,100
+C039,Zoho,zoho.com,Information Technology,India,5000-10000,1B,CRM,8,exact,domain,100
+C049,Zoho,zoho.com,Sales,India,5000-10000,5B,Vendor,8,exact,domain,100
+C059,Zoho Ltd,zoho.com,Information Technology,India,1000-5000,10B,Website,8,exact,domain,100
+C069,Zoho,zoho.com,Marketing,India,5000-10000,5B,CRM,8,exact,domain,100
+C079,Zoho,zoho.com,Finance,India,500-1000,1B,CRM,8,exact,domain,100
+C089,Zoho,zoho.com,Information Technology,India,5000-10000,1B,CRM,8,exact,domain,100
+C099,Zoho Ltd,zoho.com,Information Technology,India,10000+,,Vendor,8,exact,domain,100
+C109,Zoho Ltd,zoho.com,Sales,India,1000-5000,10B,Website,8,exact,domain,100
+C119,Zoho,zoho.com,Marketing,India,5000-10000,,Website,8,exact,domain,100
+C129,Zoho,zoho.com,Information Technology,India,500-1000,10B,Vendor,8,exact,domain,100
+C139,Zoho Ltd,zoho.com,Information Technology,India,500-1000,5B,CRM,8,exact,domain,100
+C149,Zoho Ltd,zoho.com,Marketing,India,5000-10000,,Vendor,8,exact,domain,100
+C159,Zoho Ltd,zoho.com,Sales,India,500-1000,1B,Website,8,exact,domain,100
+C169,Zoho,zoho.com,Information Technology,India,5000-10000,500M,CRM,8,exact,domain,100
+C179,Zoho,zoho.com,Information Technology,India,10000+,10B,Vendor,8,exact,domain,100
+C189,Zoho,zoho.com,Human Resources,India,5000-10000,500M,Website,8,exact,domain,100
+C199,Zoho,zoho.com,Information Technology,India,10000+,,Website,8,exact,domain,100
+C219,Zoho,zoho.com,Information Technology,India,10000+,500M,CRM,8,exact,domain,100
+C020,Byju's,byjus.com,Education,India,5000-10000,,Vendor,9,exact,domain,100
+C030,Byju's,byjus.com,Education,India,1000-5000,10B,Website,9,exact,domain,100
+C040,Byju's,byjus.com,Sales,India,5000-10000,500M,Website,9,exact,domain,100
+C050,Byju's,byjus.com,Education,India,10000+,5B,Vendor,9,exact,domain,100
+C060,Byju's,byjus.com,Education,India,500-1000,1B,Website,9,exact,domain,100
+C070,Byju's,byjus.com,Human Resources,India,500-1000,10B,Website,9,exact,domain,100
+C080,Byju's Ltd,byjus.com,Information Technology,India,500-1000,500M,Vendor,9,exact,domain,100
+C100,Byju's,byjus.com,Education,India,1000-5000,,Vendor,9,exact,domain,100
+C110,Byju's,byjus.com,Education,India,500-1000,,Website,9,exact,domain,100
+C120,Byju's,byjus.com,Education,India,10000+,500M,Vendor,9,exact,domain,100
+C130,Byju's,byjus.com,Education,India,5000-10000,10B,Vendor,9,exact,domain,100
+C140,Byju's,byjus.com,Education,India,5000-10000,5B,CRM,9,exact,domain,100
+C150,Byju's Ltd,byjus.com,Education,India,1000-5000,10B,Vendor,9,exact,domain,100
+C160,Byju's,byjus.com,Education,India,10000+,10B,CRM,9,exact,domain,100
+C180,Byju's,byjus.com,Education,India,500-1000,1B,Vendor,9,exact,domain,100
+C190,Byju's,byjus.com,Education,India,10000+,5B,Vendor,9,exact,domain,100
+C200,Byju's,byjus.com,Education,India,500-1000,500M,CRM,9,exact,domain,100
+C210,Byju's,byjus.com,Education,India,1000-5000,500M,Website,9,exact,domain,100
+C220,Byju's Ltd,byjus.com,Finance,India,500-1000,10B,CRM,9,exact,domain,100
+C041,Infosys,infosys.co,Healthcare,India,500-1000,10B,CRM,10,exact,domain,100
+C141,Infosys,infosys.co,Information Technology,India,10000+,,Website,10,exact,domain,100
+C027,Fortis Healthcare,fortishealthcare.com,Marketing,India,10000+,,Vendor,16,exact,domain,100
+C037,Fortis Healthcare,fortishealthcare.com,Healthcare,India,10000+,10B,CRM,16,exact,domain,100
+C047,Fortis Healthcare,fortishealthcare.com,Healthcare,India,1000-5000,10B,Vendor,16,exact,domain,100
+C057,Fortis Healthcare,fortishealthcare.com,Healthcare,India,500-1000,,CRM,16,exact,domain,100
+C067,Fortis Healthcare Ltd,fortishealthcare.com,Healthcare,India,10000+,5B,CRM,16,exact,domain,100
+C087,Fortis Healthcare,fortishealthcare.com,Finance,India,500-1000,,Website,16,exact,domain,100
+C097,Fortis Healthcare,fortishealthcare.com,Healthcare,India,10000+,5B,Vendor,16,exact,domain,100
+C107,Fortis Healthcare,fortishealthcare.com,Marketing,India,500-1000,5B,Vendor,16,exact,domain,100
+C117,Fortis Healthcare,fortishealthcare.com,Information Technology,India,500-1000,5B,Website,16,exact,domain,100
+C127,Fortis Healthcare Ltd,fortishealthcare.com,Finance,India,5000-10000,5B,Vendor,16,exact,domain,100
+C137,Fortis Healthcare Ltd,fortishealthcare.com,Information Technology,India,5000-10000,5B,Website,16,exact,domain,100
+C147,Fortis Healthcare,fortishealthcare.com,Healthcare,India,5000-10000,,CRM,16,exact,domain,100
+C167,Fortis Healthcare,fortishealthcare.com,Healthcare,India,5000-10000,10B,CRM,16,exact,domain,100
+C177,Fortis Healthcare,fortishealthcare.com,Marketing,India,500-1000,1B,Vendor,16,exact,domain,100
+C187,Fortis Healthcare Ltd,fortishealthcare.com,Marketing,India,500-1000,1B,Website,16,exact,domain,100
+C197,Fortis Healthcare Ltd,fortishealthcare.com,Healthcare,India,500-1000,1B,Vendor,16,exact,domain,100
+C207,Fortis Healthcare Ltd,fortishealthcare.com,Marketing,India,10000+,5B,Vendor,16,exact,domain,100
+C217,Fortis Healthcare,fortishealthcare.com,Healthcare,India,5000-10000,10B,CRM,16,exact,domain,100
+C064,HDFC Bank,hdfcbank.co,Human Resources,India,10000+,10B,CRM,53,exact,domain,100
+C102,TCS,tcs.co,Information Technology,India,10000+,500M,Website,71,exact,domain,100
+C212,TCS Ltd,tcs.co,Information Technology,India,5000-10000,1B,CRM,71,exact,domain,100
+C115,ICICI Bank,icicibank.co,Finance,India,10000+,,Vendor,84,exact,domain,100
+C155,ICICI Bank Ltd,icicibank.co,Finance,India,500-1000,5B,CRM,84,exact,domain,100
+C215,ICICI Bank,icicibank.co,Healthcare,India,5000-10000,500M,Website,84,exact,domain,100
+C170,Byju's,byjus.co,Education,India,10000+,500M,Website,89,exact,domain,100
+C158,Wipro,wipro.co,Information Technology,India,1000-5000,10B,CRM,107,exact,domain,100

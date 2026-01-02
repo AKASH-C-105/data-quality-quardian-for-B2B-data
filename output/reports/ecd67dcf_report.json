@@ -1,0 +1,58 @@
+{
+  "job_id": "ecd67dcf",
+  "timestamp": "2026-01-02T15:55:14.330937",
+  "data_type": "company",
+  "total_records": 7816,
+  "clean_records": 3538,
+  "null_records": 2477,
+  "duplicate_records": 1801,
+  "data_quality_score": 70.2,
+  "null_detection": {
+    "total_records": 7816,
+    "clean_records": 5339,
+    "null_records": 2477,
+    "null_percentage": 31.69,
+    "null_by_field": {
+      "domain": 2477
+    },
+    "required_fields_checked": [
+      "domain"
+    ]
+  },
+  "duplicate_detection": {
+    "total_records": 5339,
+    "unique_records": 3538,
+    "duplicate_records": 1801,
+    "duplicate_groups": 783,
+    "duplicate_percentage": 33.73,
+    "exact_matches": 783,
+    "fuzzy_matches": 0,
+    "similarity_threshold": 85
+  },
+  "validation": {
+    "total_records": 3538,
+    "records_with_issues": 2616,
+    "issues_by_type": {
+      "invalid_phone": 2616,
+      "country_standardized": 3025
+    }
+  },
+  "llm_corrections": {
+    "job_mappings": [],
+    "industry_standardizations": [],
+    "company_standardizations": [],
+    "domain_corrections": []
+  },
+  "llm_status": {
+    "gemini_available": true,
+    "is_configured": false,
+    "api_key_set": false,
+    "model": null
+  },
+  "issues_by_type": {
+    "missing_domain": 2477,
+    "invalid_phone": 2616,
+    "country_standardized": 3025,
+    "duplicates": 1801
+  }
+}

@@ -1,0 +1,221 @@
+{% extends "base.html" %}
+
+{% block title %}Upload CSV - Data Quality Guardian{% endblock %}
+
+{% block content %}
+<div class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text">AI-Powered</span> Data Quality Guardian
+            </h1>
+            <p class="hero-subtitle">
+                Your intelligent copilot for B2B data quality. Detect errors, flag duplicates,
+                and standardize attributes with confidence.
+            </p>
+        </div>
+    </section>
+
+    <!-- Upload Section -->
+    <section class="upload-section">
+        <div class="upload-card glass-card">
+            <div class="card-header">
+                <h2>Upload Your Data</h2>
+                <p>Upload a CSV file to start the quality check</p>
+            </div>
+
+            <form id="upload-form" action="{{ url_for('upload_file') }}" method="POST" enctype="multipart/form-data">
+                <!-- Drop Zone -->
+                <div id="drop-zone" class="drop-zone">
+                    <div class="drop-zone-content">
+                        <div class="drop-icon">📁</div>
+                        <p class="drop-text">Drag & drop your CSV file here</p>
+                        <p class="drop-subtext">or click to browse</p>
+                        <input type="file" id="file-input" name="file" accept=".csv" hidden>
+                    </div>
+                    <div id="file-preview" class="file-preview hidden">
+                        <span class="file-icon">📄</span>
+                        <span id="file-name" class="file-name"></span>
+                        <button type="button" id="remove-file" class="remove-file">×</button>
+                    </div>
+                </div>
+
+                <button type="submit" id="submit-btn" class="btn btn-primary btn-lg" style="width: 100%;" disabled>
+                    <span class="btn-text">Upload Excel file</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <h2 class="section-title">Product / Services</h2>
+        <div class="features-grid">
+            <div class="feature-card glass-card">
+                <div class="feature-icon">🔍</div>
+                <h3>Null Detection</h3>
+                <p>Rule-based detection of missing and empty values in critical fields</p>
+                <span class="feature-tag tag-blue">Rule-Based</span>
+            </div>
+
+            <div class="feature-card glass-card">
+                <div class="feature-icon">👥</div>
+                <h3>Duplicate Detection</h3>
+                <p>Exact and fuzzy matching to identify potential duplicate records</p>
+                <span class="feature-tag tag-blue">Rule-Based</span>
+            </div>
+
+            <div class="feature-card glass-card">
+                <div class="feature-icon">✅</div>
+                <h3>Data Validation</h3>
+                <p>Validate email, phone, domain, and URL formats automatically</p>
+                <span class="feature-tag tag-blue">Rule-Based</span>
+            </div>
+
+            <div class="feature-card glass-card">
+                <div class="feature-icon">🏢</div>
+                <h3>Standardization</h3>
+                <p>Normalize company names, industries, and domains</p>
+                <span class="feature-tag tag-purple">LLM-Powered</span>
+            </div>
+
+            <div class="feature-card glass-card">
+                <div class="feature-icon">💼</div>
+                <h3>Job Mapping</h3>
+                <p>Map job titles to normalized function categories</p>
+                <span class="feature-tag tag-purple">LLM-Powered</span>
+            </div>
+
+            <div class="feature-card glass-card">
+                <div class="feature-icon">📊</div>
+                <h3>QA Report</h3>
+                <p>Comprehensive report with data quality score and issue breakdown</p>
+                <span class="feature-tag tag-green">Output</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Peoples Section -->
+    <section class="features-section">
+        <h2 class="section-title">Key Features</h2>
+        <div class="format-card glass-card">
+            <div class="format-grid">
+                <div class="format-type">
+                    <h4>🏢 Company Data Fields</h4>
+                    <ul>
+                        <li>name</li>
+                        <li>website</li>
+                        <li>domain</li>
+                        <li>country</li>
+                        <li>industry</li>
+                        <li>size</li>
+                        <li>revenue</li>
+                    </ul>
+                </div>
+                <div class="format-type">
+                    <h4>👤 People Data Fields</h4>
+                    <ul>
+                        <li>name</li>
+                        <li>title</li>
+                        <li>email</li>
+                        <li>phone</li>
+                        <li>role_function</li>
+                        <li>company</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+    // File upload handling
+    const dropZone = document.getElementById('drop-zone');
+    const fileInput = document.getElementById('file-input');
+    const filePreview = document.getElementById('file-preview');
+    const fileName = document.getElementById('file-name');
+    const removeFile = document.getElementById('remove-file');
+    const submitBtn = document.getElementById('submit-btn');
+    const uploadForm = document.getElementById('upload-form');
+
+    // Click to browse
+    dropZone.addEventListener('click', () => {
+        if (!filePreview.classList.contains('hidden')) return;
+        fileInput.click();
+    });
+
+    // Drag and drop events
+    ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+        dropZone.addEventListener(eventName, preventDefaults, false);
+    });
+
+    function preventDefaults(e) {
+        e.preventDefault();
+        e.stopPropagation();
+    }
+
+    ['dragenter', 'dragover'].forEach(eventName => {
+        dropZone.addEventListener(eventName, () => {
+            dropZone.classList.add('drag-over');
+        });
+    });
+
+    ['dragleave', 'drop'].forEach(eventName => {
+        dropZone.addEventListener(eventName, () => {
+            dropZone.classList.remove('drag-over');
+        });
+    });
+
+    // Handle drop
+    dropZone.addEventListener('drop', (e) => {
+        const files = e.dataTransfer.files;
+        if (files.length) {
+            handleFile(files[0]);
+        }
+    });
+
+    // Handle file input change
+    fileInput.addEventListener('change', () => {
+        if (fileInput.files.length) {
+            handleFile(fileInput.files[0]);
+        }
+    });
+
+    function handleFile(file) {
+        if (!file.name.endsWith('.csv')) {
+            alert('Please upload a CSV file');
+            return;
+        }
+
+        fileName.textContent = file.name;
+        dropZone.querySelector('.drop-zone-content').classList.add('hidden');
+        filePreview.classList.remove('hidden');
+        submitBtn.disabled = false;
+        submitBtn.classList.add('active');
+
+        // Create a new FileList with the file
+        const dataTransfer = new DataTransfer();
+        dataTransfer.items.add(file);
+        fileInput.files = dataTransfer.files;
+    }
+
+    // Remove file
+    removeFile.addEventListener('click', (e) => {
+        e.stopPropagation();
+        fileInput.value = '';
+        dropZone.querySelector('.drop-zone-content').classList.remove('hidden');
+        filePreview.classList.add('hidden');
+        submitBtn.disabled = true;
+        submitBtn.classList.remove('active');
+    });
+
+    // Form submission
+    uploadForm.addEventListener('submit', () => {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span class="spinner"></span> Processing...';
+    });
+</script>
+{% endblock %}

@@ -1,0 +1,337 @@
+{% extends "base.html" %}
+
+{% block title %}Results - Data Quality Guardian{% endblock %}
+
+{% block content %}
+<div class="container">
+    <!-- Results Header -->
+    <section class="results-header">
+        <div class="header-content">
+            <h1>Processing Results</h1>
+            <p>File: <strong>{{ job.filename }}</strong> | Data Type: <span class="data-type-badge">{{
+                    job.data_type|capitalize }}</span></p>
+        </div>
+    </section>
+
+    {% if job.status == 'completed' and job.report %}
+    <!-- Quality Score Card -->
+    <section class="score-section">
+        <div class="score-card glass-card">
+            <div class="score-circle">
+                <svg viewBox="0 0 100 100">
+                    <circle class="score-bg" cx="50" cy="50" r="45"></circle>
+                    <circle class="score-progress" cx="50" cy="50" r="45" stroke-dasharray="283"
+                        stroke-dashoffset="{{ 283 - (283 * job.report.data_quality_score / 100) }}"></circle>
+                </svg>
+                <div class="score-value">{{ job.report.data_quality_score }}%</div>
+            </div>
+            <div class="score-info">
+                <h2>Data Quality Score</h2>
+                <p>
+                    {% if job.report.data_quality_score >= 80 %}
+                    Excellent! Your data is in great shape.
+                    {% elif job.report.data_quality_score >= 60 %}
+                    Good quality with some issues to address.
+                    {% elif job.report.data_quality_score >= 40 %}
+                    Moderate quality - significant issues found.
+                    {% else %}
+                    Poor quality - major issues need attention.
+                    {% endif %}
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Cards -->
+    <section class="stats-section">
+        <h2 class="section-title">Summary Statistics</h2>
+        <div class="stats-grid">
+            <div class="stat-card glass-card stat-total">
+                <div class="stat-icon">📊</div>
+                <div class="stat-content">
+                    <div class="stat-value">{{ job.report.total_records }}</div>
+                    <div class="stat-label">Total Records</div>
+                </div>
+            </div>
+
+            <div class="stat-card glass-card stat-clean">
+                <div class="stat-icon">✅</div>
+                <div class="stat-content">
+                    <div class="stat-value">{{ job.report.clean_records }}</div>
+                    <div class="stat-label">Clean Records</div>
+                </div>
+            </div>
+
+            <div class="stat-card glass-card stat-null">
+                <div class="stat-icon">⚠️</div>
+                <div class="stat-content">
+                    <div class="stat-value">{{ job.report.null_records }}</div>
+                    <div class="stat-label">Null Records</div>
+                </div>
+            </div>
+
+            <div class="stat-card glass-card stat-dup">
+                <div class="stat-icon">👥</div>
+                <div class="stat-content">
+                    <div class="stat-value">{{ job.report.duplicate_records }}</div>
+                    <div class="stat-label">Duplicate Records</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Issues Breakdown -->
+    <section class="issues-section">
+        <h2 class="section-title">Issues Breakdown</h2>
+        <div class="issues-card glass-card">
+            {% if job.report.issues_by_type %}
+            <div class="issues-list">
+                {% for issue_type, count in job.report.issues_by_type.items() %}
+                <div class="issue-item">
+                    <div class="issue-info">
+                        <span class="issue-icon">
+                            {% if 'missing' in issue_type or 'null' in issue_type %}⚠️
+                            {% elif 'invalid' in issue_type %}❌
+                            {% elif 'duplicate' in issue_type %}👥
+                            {% else %}📝{% endif %}
+                        </span>
+                        <span class="issue-name">{{ issue_type.replace('_', ' ').title() }}</span>
+                    </div>
+                    <div class="issue-count">{{ count }}</div>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <p class="no-issues">No issues found!</p>
+            {% endif %}
+        </div>
+    </section>
+
+    <!-- LLM Corrections -->
+    {% if job.report.llm_corrections %}
+    <section class="corrections-section">
+        <h2 class="section-title">LLM Corrections & Mappings</h2>
+
+        <!-- Job Mappings -->
+        {% if job.report.llm_corrections.job_mappings and job.report.llm_corrections.job_mappings|length > 0 %}
+        <div class="corrections-card glass-card">
+            <h3>Job Title Mappings</h3>
+            <div class="corrections-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Original Title</th>
+                            <th>Mapped Function</th>
+                            <th>Confidence</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for mapping in job.report.llm_corrections.job_mappings[:10] %}
+                        <tr>
+                            <td>{{ mapping.original }}</td>
+                            <td><span class="function-badge">{{ mapping.mapped_to }}</span></td>
+                            <td>
+                                <div class="confidence-bar">
+                                    <div class="confidence-fill" style="width: {{ (mapping.confidence * 100)|int }}%">
+                                    </div>
+                                    <span>{{ (mapping.confidence * 100)|int }}%</span>
+                                </div>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+                {% if job.report.llm_corrections.job_mappings|length > 10 %}
+                <p class="table-note">Showing 10 of {{ job.report.llm_corrections.job_mappings|length }} mappings</p>
+                {% endif %}
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- Industry Standardizations -->
+        {% if job.report.llm_corrections.industry_standardizations and
+        job.report.llm_corrections.industry_standardizations|length > 0 %}
+        <div class="corrections-card glass-card">
+            <h3>Industry Standardizations</h3>
+            <div class="corrections-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Original</th>
+                            <th>Standardized</th>
+                            <th>Confidence</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for std in job.report.llm_corrections.industry_standardizations[:10] %}
+                        <tr>
+                            <td>{{ std.original }}</td>
+                            <td>{{ std.standardized }}</td>
+                            <td>
+                                <div class="confidence-bar">
+                                    <div class="confidence-fill" style="width: {{ (std.confidence * 100)|int }}%"></div>
+                                    <span>{{ (std.confidence * 100)|int }}%</span>
+                                </div>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- Company Standardizations -->
+        {% if job.report.llm_corrections.company_standardizations and
+        job.report.llm_corrections.company_standardizations|length > 0 %}
+        <div class="corrections-card glass-card">
+            <h3>Company Name Standardizations</h3>
+            <div class="corrections-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Original</th>
+                            <th>Standardized</th>
+                            <th>Confidence</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for std in job.report.llm_corrections.company_standardizations[:10] %}
+                        <tr>
+                            <td>{{ std.original }}</td>
+                            <td>{{ std.standardized }}</td>
+                            <td>
+                                <div class="confidence-bar">
+                                    <div class="confidence-fill" style="width: {{ (std.confidence * 100)|int }}%"></div>
+                                    <span>{{ (std.confidence * 100)|int }}%</span>
+                                </div>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        {% endif %}
+    </section>
+    {% endif %}
+
+    <!-- Download Section -->
+    <section class="download-section">
+        <h2 class="section-title">Download Results</h2>
+        <div class="download-grid">
+            <a href="{{ url_for('download', file_type='cleaned', job_id=job.id) }}" class="download-card glass-card">
+                <div class="download-icon">📄</div>
+                <div class="download-info">
+                    <h3>Cleaned Data (CSV)</h3>
+                    <p>{{ job.report.clean_records }} records</p>
+                </div>
+            </a>
+
+            <a href="{{ url_for('download', file_type='cleaned_json', job_id=job.id) }}"
+                class="download-card glass-card">
+                <div class="download-icon">📋</div>
+                <div class="download-info">
+                    <h3>Cleaned Data (JSON)</h3>
+                    <p>{{ job.report.clean_records }} records</p>
+                </div>
+            </a>
+
+            <a href="{{ url_for('download', file_type='nulls', job_id=job.id) }}" class="download-card glass-card">
+                <div class="download-icon">⚠️</div>
+                <div class="download-info">
+                    <h3>Null Records</h3>
+                    <p>{{ job.report.null_records }} records</p>
+                </div>
+            </a>
+
+            <a href="{{ url_for('download', file_type='duplicates', job_id=job.id) }}" class="download-card glass-card">
+                <div class="download-icon">👥</div>
+                <div class="download-info">
+                    <h3>Duplicate Records</h3>
+                    <p>{{ job.report.duplicate_records }} records</p>
+                </div>
+            </a>
+
+            <a href="{{ url_for('download', file_type='report', job_id=job.id) }}"
+                class="download-card glass-card download-full">
+                <div class="download-icon">📊</div>
+                <div class="download-info">
+                    <h3>Full QA Report (JSON)</h3>
+                    <p>Complete analysis with all details</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- View Report Button -->
+    <section class="actions-section">
+        <a href="{{ url_for('report', job_id=job.id) }}" class="btn btn-primary btn-lg">
+            View Detailed Report
+        </a>
+        <a href="{{ url_for('index') }}" class="btn btn-secondary btn-lg">
+            Process Another File
+        </a>
+    </section>
+
+    {% else %}
+    <!-- Loading/Error State -->
+    <section class="loading-section">
+        <div class="loading-card glass-card">
+            {% if job.status == 'processing' %}
+            <div class="spinner large"></div>
+            <h2>Processing your data...</h2>
+            <p>This may take a few moments</p>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: {{ job.progress }}%"></div>
+            </div>
+            <p class="progress-text">{{ job.progress }}% complete</p>
+            {% elif job.status == 'pending' %}
+            <div class="spinner large"></div>
+            <h2>Starting processing...</h2>
+            {% else %}
+            <div class="error-icon">❌</div>
+            <h2>Something went wrong</h2>
+            <p>{{ job.error if job.error else 'Unknown error occurred' }}</p>
+            <a href="{{ url_for('index') }}" class="btn btn-primary">Try Again</a>
+            {% endif %}
+        </div>
+    </section>
+    {% endif %}
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+    // Animate score circle on load
+    document.addEventListener('DOMContentLoaded', function () {
+        const scoreCircle = document.querySelector('.score-progress');
+        if (scoreCircle) {
+            const offset = scoreCircle.getAttribute('stroke-dashoffset');
+            scoreCircle.style.strokeDashoffset = '283';
+            setTimeout(function () {
+                scoreCircle.style.transition = 'stroke-dashoffset 1s ease-in-out';
+                scoreCircle.style.strokeDashoffset = offset;
+            }, 100);
+        }
+    });
+
+    // Auto-refresh for processing status
+    {% if job.status == 'pending' or job.status == 'processing' %}
+    setInterval(function () {
+        fetch('/api/status/{{ job.id }}')
+            .then(function (response) { return response.json(); })
+            .then(function (data) {
+                if (data.status === 'completed' || data.status === 'error') {
+                    window.location.reload();
+                } else {
+                    var progressFill = document.querySelector('.progress-fill');
+                    var progressText = document.querySelector('.progress-text');
+                    if (progressFill) progressFill.style.width = data.progress + '%';
+                    if (progressText) progressText.textContent = data.progress + '% complete';
+                }
+            });
+    }, 2000);
+    {% endif %}
+</script>
+{% endblock %}

@@ -1,0 +1,16 @@
+{
+  "job_id": "bb3856e2",
+  "timestamp": "2026-01-02T15:39:19.954526",
+  "data_type": "company",
+  "total_records": 1002,
+  "clean_records": 994,
+  "null_records": 0,
+  "duplicate_records": 8,
+  "data_quality_score": 99.4,
+  "null_detection": {
+    "total_records": 1002,
+    "clean_records": 1002,
+    "null_records": 0,
+    "null_percentage": 0.0,
+    "null_by_field": {
+      "name": 

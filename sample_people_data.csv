@@ -1,0 +1,21 @@
+name,title,email,phone,role_function,company
+John Smith,Account Executive,john.smith@microsoft.com,+1-555-123-4567,,Microsoft
+Jane Doe,Senior Software Engineer,jane.doe@google.com,+1-555-234-5678,,Google
+Bob Johnson,Marketing Manager,bob.johnson@apple.com,+1-555-345-6789,,Apple
+Alice Williams,Sales Development Representative,alice.williams@salesforce.com,+1-555-456-7890,,Salesforce
+,HR Director,hr@amazon.com,+1-555-567-8901,,Amazon
+Charlie Brown,Chief Executive Officer,charlie.brown@netflix.com,invalid-phone,,Netflix
+Diana Prince,Product Manager,diana.prince@meta.com,+1-555-678-9012,,Meta
+Eve Wilson,BDR,eve.wilson@adobe.com,+1-555-789-0123,,Adobe
+Frank Miller,DevOps Engineer,frank.miller@oracle.com,+1-555-890-1234,,Oracle
+Grace Lee,Content Writer,grace.lee@spotify.com,+46-8-123-4567,,Spotify
+,,,+1-555-999-0000,,
+Henry Taylor,VP of Sales,henry.taylor@tesla.com,+1-555-111-2222,,Tesla
+Ivy Chen,Data Scientist,ivy.chen@nvidia.com,+1-555-222-3333,,Nvidia
+Jack Davis,Account Manager,jack.davis@microsoft.com,+1-555-333-4444,,Microsoft
+John Smith,Account Executive,john.smith@microsoft.com,+1-555-123-4567,,Microsoft
+Kate Brown,Recruiter,kate.brown@ibm.com,+1-555-444-5555,,IBM
+Leo Martinez,Financial Analyst,leo.martinez@intel.com,+1-555-555-6666,,Intel
+Mia Johnson,Customer Success Manager,mia.johnson@salesforce.com,+1-555-666-7777,,Salesforce
+Noah Wilson,Software Developer,noah.wilson@amd.com,+1-555-777-8888,,AMD
+Olivia Anderson,Chief Technology Officer,olivia.anderson@uber.com,+1-555-888-9999,,Uber

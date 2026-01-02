@@ -1,0 +1,82 @@
+{
+  "job_id": "81e0cac0",
+  "timestamp": "2026-01-02T15:51:05.630047",
+  "data_type": "company",
+  "total_records": 220,
+  "clean_records": 20,
+  "null_records": 0,
+  "duplicate_records": 200,
+  "data_quality_score": 72.7,
+  "null_detection": {
+    "total_records": 220,
+    "clean_records": 220,
+    "null_records": 0,
+    "null_percentage": 0.0,
+    "null_by_field": {
+      "domain": 0
+    },
+    "required_fields_checked": [
+      "domain"
+    ]
+  },
+  "duplicate_detection": {
+    "total_records": 220,
+    "unique_records": 20,
+    "duplicate_records": 200,
+    "duplicate_groups": 17,
+    "duplicate_percentage": 90.91,
+    "exact_matches": 17,
+    "fuzzy_matches": 0,
+    "similarity_threshold": 85
+  },
+  "validation": {
+    "total_records": 20,
+    "records_with_issues": 0,
+    "issues_by_type": {
+      "country_standardized": 2
+    }
+  },
+  "llm_corrections": {
+    "job_mappings": [],
+    "industry_standardizations": [
+      {
+        "original": "Finance",
+        "standardized": "Financial Services",
+        "confidence": 0.9
+      },
+      {
+        "original": "Finance",
+        "standardized": "Financial Services",
+        "confidence": 0.9
+      },
+      {
+        "original": "Finance",
+        "standardized": "Financial Services",
+        "confidence": 0.9
+      },
+      {
+        "original": "Finance",
+        "standardized": "Financial Services",
+        "confidence": 0.9
+      },
+      {
+        "original": "Finance",
+        "standardized": "Financial Services",
+        "confidence": 0.9
+      }
+    ],
+    "company_standardizations": [],
+    "domain_corrections": []
+  },
+  "llm_status": {
+    "gemini_available": true,
+    "is_configured": false,
+    "api_key_set": false,
+    "model": null
+  },
+  "issues_by_type": {
+    "missing_domain": 0,
+    "country_standardized": 2,
+    "duplicates": 200
+  }
+}

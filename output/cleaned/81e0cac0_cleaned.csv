@@ -1,0 +1,21 @@
+company_id,company_name,domain,industry,country,size,revenue,source,_domain_valid,_domain_error,_country_standardized,_industry_standardized,_industry_confidence
+C143,Accenture Ltd,accenture.co,Consulting,USA,10000+,500M,Vendor,True,,United States,Consulting,0.9
+C209,Zoho,zoho.co,Sales,India,10000+,1B,Website,True,,India,Sales,0.5
+C216,Apollo Hospitals,apollohospitals.co,Healthcare,India,500-1000,5B,Website,True,,India,Healthcare,0.9
+C001,Infosys,infosys.com,Information Technology,India,1000-5000,5B,Website,True,,India,Information Technology,0.9
+C002,TCS,tcs.com,Healthcare,India,1000-5000,10B,Website,True,,India,Healthcare,0.9
+C003,Accenture Ltd,accenture.com,Consulting,USA,500-1000,1B,Website,True,,United States,Consulting,0.9
+C004,HDFC Bank,hdfcbank.com,Finance,India,10000+,5B,Vendor,True,,India,Financial Services,0.9
+C005,ICICI Bank Ltd,icicibank.com,Finance,India,5000-10000,500M,Vendor,True,,India,Financial Services,0.9
+C006,Apollo Hospitals,apollohospitals.com,Healthcare,India,1000-5000,1B,Vendor,True,,India,Healthcare,0.9
+C007,Fortis Healthcare,fortishealthcare.co,Healthcare,India,10000+,500M,CRM,True,,India,Healthcare,0.9
+C008,Wipro,wipro.com,Information Technology,India,1000-5000,1B,Website,True,,India,Information Technology,0.9
+C009,Zoho,zoho.com,Marketing,India,10000+,10B,CRM,True,,India,Marketing,0.5
+C010,Byju's,byjus.com,Marketing,India,5000-10000,1B,Website,True,,India,Marketing,0.5
+C011,Infosys,infosys.co,Information Technology,India,1000-5000,,CRM,True,,India,Information Technology,0.9
+C072,TCS Ltd,tcs.co,Finance,India,500-1000,,Website,True,,India,Financial Services,0.9
+C108,Wipro Ltd,wipro.co,Information Technology,India,1000-5000,10B,Vendor,True,,India,Information Technology,0.9
+C017,Fortis Healthcare,fortishealthcare.com,Healthcare,India,10000+,5B,Website,True,,India,Healthcare,0.9
+C085,ICICI Bank,icicibank.co,Finance,India,10000+,,Website,True,,India,Financial Services,0.9
+C054,HDFC Bank,hdfcbank.co,Finance,India,10000+,500M,CRM,True,,India,Financial Services,0.9
+C090,Byju's,byjus.co,Education,India,5000-10000,,Vendor,True,,India,Education,0.9

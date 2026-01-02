@@ -1,0 +1,21 @@
+name,website,domain,country,industry,size,revenue
+Microsoft Corporation,https://microsoft.com,microsoft.com,USA,Tech,10000+,100B+
+Google LLC,https://google.com,google.com,United States,Technology,10000+,200B+
+MS,https://microsoft.com,microsoft.com,US,Software,10000+,100B+
+Apple Inc,https://apple.com,apple.com,USA,Consumer Electronics,10000+,300B+
+,https://amazon.com,amazon.com,US,Ecommerce,10000+,400B+
+Facebook,https://facebook.com,meta.com,USA,Social Media,10000+,80B+
+Meta Platforms,https://meta.com,meta.com,United States,Tech,10000+,80B+
+Netflix Inc,https://netflix.com,netflix.com,US,Entertainment,5000-10000,30B+
+Spotify,https://spotify.com,spotify.com,Sweden,Music Streaming,5000-10000,10B+
+,,,,,
+Tesla Motors,https://tesla.com,tesla.com,USA,Automotive,10000+,50B+
+Tesla Inc,https://tesla.com,tesla.com,US,Auto,10000+,50B+
+Salesforce,https://salesforce.com,salesforce.com,USA,SaaS,10000+,25B+
+Adobe Systems,https://adobe.com,adobe.com,United States,Software,10000+,15B+
+Oracle Corporation,https://oracle.com,oracle.com,USA,Enterprise Software,10000+,40B+
+IBM,https://ibm.com,ibm.com,US,IT,10000+,60B+
+Intel Corporation,https://intel.com,intel.com,USA,Semiconductors,10000+,70B+
+Nvidia,https://nvidia.com,nvidia.com,USA,Tech,10000+,25B+
+AMD,https://amd.com,amd.com,US,Semiconductors,10000+,15B+
+Uber Technologies,,uber.com,USA,Transportation,10000+,30B+
